@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8fafb">
+  <meta name="description" content="收集与浏览团队的 AI 视频角色素材。">
+  <title>Cue the Cast</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <svg class="sticker-filters" aria-hidden="true" focusable="false" width="0" height="0">
+    <defs>
+      <filter id="sticker-foil" x="-10%" y="-12%" width="120%" height="124%"
+              primitiveUnits="objectBoundingBox" color-interpolation-filters="sRGB">
+        <feMorphology in="SourceAlpha" operator="erode" radius=".008 .012" result="inside"/>
+        <feComposite in="SourceAlpha" in2="inside" operator="out" result="rim"/>
+        <feFlood flood-color="#6b7f9d" flood-opacity=".25" result="metal"/>
+        <feComposite in="metal" in2="rim" operator="in" result="metalRim"/>
+        <feComposite in="metalRim" in2="SourceGraphic" operator="over" result="laminate"/>
+        <feImage href="./sticker-foil.png?v=2" x="0" y="0" width="1" height="1"
+                 preserveAspectRatio="none" result="foil"/>
+        <feComposite in="foil" in2="SourceAlpha" operator="in" result="reflection"/>
+        <feComposite in="reflection" in2="laminate" operator="over"/>
+      </filter>
+    </defs>
+  </svg>
+  <p class="copyright">© TT-Design-Effect</p>
+  <main class="shell">
+    <section class="intro" aria-labelledby="page-title">
+      <div class="intro-copy">
+        <div class="sticker-title">
+          <div class="sticker-decorations" aria-hidden="true">
+            <span class="emoji-sticker sticker-alien">👽</span>
+            <span class="emoji-sticker sticker-cat">🐱</span>
+            <span class="emoji-sticker sticker-fire">🔥</span>
+            <span class="emoji-sticker sticker-laugh">🤣</span>
+            <span class="emoji-sticker sticker-heart">💚</span>
+            <span class="emoji-sticker sticker-invader">👾</span>
+            <span class="emoji-sticker sticker-film">🎬</span>
+          </div>
+          <h1 id="page-title" lang="en" aria-label="Cue the Cast">
+            <span class="title-line" data-sticker-text="Cue the" aria-hidden="true">Cue the</span>
+            <span class="title-line title-line-main" data-sticker-text="Cast" aria-hidden="true">Cast</span>
+          </h1>
+        </div>
+      </div>
+    </section>
+    <section class="library" aria-labelledby="library-title">
+      <div class="toolbar">
+        <div class="filters" role="group" aria-label="筛选角色">
+          <label class="filter"><span data-icon="category" aria-hidden="true"></span><select id="type-filter" aria-label="类型"></select><span data-icon="down" aria-hidden="true"></span></label>
+          <label class="filter"><span data-icon="source" aria-hidden="true"></span><select id="source-filter" aria-label="来源"></select><span data-icon="down" aria-hidden="true"></span></label>
+          <label class="filter"><span data-icon="calendar" aria-hidden="true"></span><select id="date-filter" aria-label="入库时间"><option value="">入库时间 · 所有</option><option value="30">近30天</option><option value="180">近半年</option></select><span data-icon="down" aria-hidden="true"></span></label>
+        </div>
+        <label class="search"><span data-icon="search" aria-hidden="true"></span><input type="search" id="search" placeholder="搜索角色…" aria-label="搜索角色"></label>
+      </div>
+      <div class="section-heading"><h2 id="library-title">全部角色</h2><span id="count" aria-live="polite"></span></div>
+      <div id="library-status" role="status" hidden></div>
+      <div class="cards" id="cards"></div>
+    </section>
+  </main>
+  <dialog id="gallery" aria-labelledby="gallery-title">
+    <div class="dialog-head">
+      <div>
+        <h2 id="gallery-title"></h2>
+        <div class="hashtags" id="gallery-hashtags" hidden></div>
+        <p id="gallery-meta"></p>
+        <p id="gallery-contributor"></p>
+        <p id="gallery-date"></p>
+      </div>
+      <button type="button" class="icon-button" data-close aria-label="关闭图库"><span data-icon="close" aria-hidden="true"></span></button>
+    </div>
+    <div class="gallery-stage">
+      <img id="gallery-image" alt="">
+      <button type="button" class="gallery-prev icon-button" id="gallery-prev" aria-label="上一张"><span data-icon="left" aria-hidden="true"></span></button>
+      <button type="button" class="gallery-next icon-button" id="gallery-next" aria-label="下一张"><span data-icon="right" aria-hidden="true"></span></button>
+      <span id="gallery-index" aria-live="polite"></span>
+    </div>
+    <div class="gallery-footer">
+      <div class="gallery-strip" id="gallery-strip" aria-label="图库缩略图"></div>
+      <button type="button" class="gallery-download" id="gallery-download"><span data-icon="download" aria-hidden="true"></span><span id="download-label">打包下载</span></button>
+    </div>
+    <p class="download-status" id="download-status" role="status" hidden></p>
+  </dialog>
+
+</body>
+</html>
