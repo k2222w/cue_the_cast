@@ -183,11 +183,12 @@ h2 { font-weight:700; letter-spacing:-.038em; font-size:1.375rem; line-height:1.
 .hashtags { display:flex; flex-wrap:wrap; gap:4px 7px; color:#25566d; font-size:.8125rem; line-height:1.45; }
 .card-details .hashtags { margin-top:6px; }
 .hashtag { overflow-wrap:anywhere; }
-.card-bottom { display:flex; align-items:center; justify-content:space-between; gap:8px; margin-top:auto; padding-top:10px; }
-.miniatures { display:flex; align-items:center; min-width:0; }
-.miniatures img { width:24px; height:24px; padding:1px; object-fit:contain; border-radius:6px; background:#fff; }
-.miniatures img + img { margin-left:-5px; }
-.gallery-label { display:flex; align-items:center; gap:5px; color:#23536a; font-size:.8125rem; font-weight:650; white-space:nowrap; }
+.card-bottom { display:flex; flex-wrap:wrap; align-items:center; gap:5px; margin-top:auto; padding-top:10px; }
+.copyright-chip { display:inline-flex; flex:none; align-items:center; padding:3px 7px; border-radius:7px; font-size:.8125rem; font-weight:650; line-height:1.35; white-space:nowrap; }
+.copyright-chip[data-copyright="yes"] { background:#fff0b6; color:#6b490b; }
+.copyright-chip[data-copyright="no"] { background:#d7f1de; color:#215a37; }
+.gallery-title-row { display:flex; flex-wrap:wrap; align-items:center; gap:7px; }
+.gallery-label { display:flex; align-items:center; gap:5px; margin-left:auto; color:#23536a; font-size:.8125rem; font-weight:650; white-space:nowrap; }
 .gallery-label svg { width:16px; height:16px; }
 #library-status:not([hidden]) { border:1px solid var(--line); border-radius:22px; padding:35px 18px; margin-bottom:16px; color:var(--muted); background:white; text-align:center; }
 dialog {
@@ -277,7 +278,6 @@ body:has(dialog[open]) { overflow:hidden; }
   .sticker-title { --sticker-size:clamp(1.85rem,9.8vw,3.3rem); min-height:clamp(11rem,48vw,13rem); }
   .sticker-title h1 { font-size:clamp(4.9rem,21vw,6.75rem); }
   .sticker-laugh { --x:88%; }
-  .miniatures img:nth-child(n+3) { display:none; }
   .gallery-footer { flex-wrap:wrap; gap:7px; }
   .gallery-strip { flex-basis:100%; }
   .gallery-download { margin-left:auto; }

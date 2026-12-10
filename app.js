@@ -88,6 +88,12 @@ function recordSources(record) {
   return Array.isArray(record.source) ? record.source : [record.source].filter(Boolean);
 }
 
+function setCopyrightChip(chip, record) {
+  chip.hidden = typeof record.hasCopyright !== 'boolean';
+  chip.dataset.copyright = record.hasCopyright ? 'yes' : 'no';
+  chip.textContent = chip.hidden ? '' : (record.hasCopyright ? '有版权' : '无版权');
+}
+
 function card(record) {
   const container = element('article', 'card');
   const cover = element('div', 'cover');
@@ -102,12 +108,11 @@ function card(record) {
   showHashtags(hashtags, record.hashtags);
 
   const bottom = element('div', 'card-bottom');
-  const thumbnails = element('div', 'miniatures');
-  thumbnails.setAttribute('aria-hidden', 'true');
-  for (const url of record.images.slice(0, 3)) thumbnails.append(image(url, ''));
+  const copyrightChip = element('span', 'copyright-chip');
+  setCopyrightChip(copyrightChip, record);
   const galleryLabel = element('span', 'gallery-label');
   galleryLabel.append(icon('images'), '图库 · ' + record.images.length + ' 张');
-  bottom.append(thumbnails, galleryLabel);
+  bottom.append(copyrightChip, galleryLabel);
 
   const openCard = button('card-open', '打开 ' + record.name + ' 的图库，共 ' + record.images.length + ' 张');
   openCard.setAttribute('aria-haspopup', 'dialog');
@@ -190,6 +195,7 @@ function openGallery(record) {
   galleryRecord = record;
   activePhoto = record.cover;
   $('#gallery-title').textContent = record.name;
+  setCopyrightChip($('#gallery-copyright'), record);
   $('#gallery-meta').textContent = [record.type, ...recordSources(record)].join(' · ');
   $('#gallery-contributor').textContent = contributorText(record);
   $('#gallery-date').textContent = entryDate(record);

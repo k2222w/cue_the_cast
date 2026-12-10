@@ -2,6 +2,7 @@ export const types = ['宠物IP', '抽象IP', '官方IP', '真人网红'];
 export const sources = ['抖音', '小红书', 'Bilibili', 'Instagram', 'TikTok', 'PUGC', 'UGC', '影视游', '其他'];
 export const demo = {
   id: 'suica',
+  hasCopyright: true,
   name: 'Suica 紫色兔子',
   type: '官方IP',
   source: '小红书',
