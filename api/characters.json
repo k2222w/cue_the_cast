@@ -1,1 +1,33 @@
-[]
+[
+  {
+    "id": "maodie",
+    "name": "耄耋",
+    "type": "宠物IP",
+    "source": [
+      "抖音",
+      "小红书"
+    ],
+    "contributor": "@Yi Ding",
+    "createdAt": "2026-12-10T08:00:00.000Z",
+    "cover": 0,
+    "hashtags": [
+      "#圆头耄耋",
+      "#圆头猫爹",
+      "#耄耋猫"
+    ],
+    "imageNames": [
+      "橘猫-双脚站立-白底全身.png",
+      "啊呀，骇死我哩！.jpg",
+      "耄耋-表情.jpg",
+      "耄耋-火焰尾巴.jpg",
+      "耄耋-抱苹果.jpg"
+    ],
+    "images": [
+      "/characters/maodie/standing.png",
+      "/characters/maodie/standing-round.jpg",
+      "/characters/maodie/reaction.jpg",
+      "/characters/maodie/flame-tail.jpg",
+      "/characters/maodie/apple.jpg"
+    ]
+  }
+]

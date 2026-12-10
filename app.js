@@ -84,6 +84,10 @@ function showHashtags(container, hashtags = []) {
   container.hidden = hashtags.length === 0;
 }
 
+function recordSources(record) {
+  return Array.isArray(record.source) ? record.source : [record.source].filter(Boolean);
+}
+
 function card(record) {
   const container = element('article', 'card');
   const cover = element('div', 'cover');
@@ -91,7 +95,7 @@ function card(record) {
 
   const details = element('div', 'card-details');
   const tags = element('div', 'tags');
-  tags.append(element('span', 'tag', record.type), element('span', 'tag', record.source));
+  tags.append(element('span', 'tag', record.type), ...recordSources(record).map(source => element('span', 'tag', source)));
   const contributor = element('p', 'card-contributor', contributorText(record));
   const date = element('p', 'card-date', entryDate(record));
   const hashtags = element('div', 'hashtags');
@@ -119,7 +123,7 @@ function filterTitle(hasKeywords) {
   const date = filterDate.value ? filterDate.selectedOptions[0].textContent : '';
   const selected = [type, source, date].filter(Boolean);
   if (selected.length > 1) return selected.join(' · ');
-  if (type) return type === '宠物' ? '宠物角色' : type;
+  if (type) return type;
   if (source) return source + '角色';
   if (date) return date + '入库的角色';
   return hasKeywords ? '搜索结果' : '全部角色';
@@ -140,9 +144,10 @@ function render() {
   const keywords = search.value.toLocaleLowerCase().trim().split(/\s+/).filter(Boolean);
   const after = timeBoundary(filterDate.value);
   const matches = records.filter(record => {
-    const haystack = [record.name, record.type, record.source, record.contributor, ...(record.hashtags ?? [])].join(' ').toLocaleLowerCase();
+    const origin = recordSources(record);
+    const haystack = [record.name, record.type, ...origin, record.contributor, ...(record.hashtags ?? [])].join(' ').toLocaleLowerCase();
     return (!filterType.value || record.type === filterType.value)
-      && (!filterSource.value || record.source === filterSource.value)
+      && (!filterSource.value || origin.includes(filterSource.value))
       && Date.parse(record.createdAt) >= after
       && keywords.every(keyword => haystack.includes(keyword));
   });
@@ -158,7 +163,7 @@ function render() {
 render();
 // Display existing records under the new categories without rewriting stored data.
 const legacyTypes = new Map([
-  ['meme', '抽象IP'], ['IP角色', '官方IP'], ['虚拟人', '抽象IP'], ['其他', '抽象IP'],
+  ['宠物', '宠物IP'], ['meme', '抽象IP'], ['IP角色', '官方IP'], ['虚拟人', '抽象IP'], ['其他', '抽象IP'],
 ]);
 
 async function refresh() {
@@ -185,7 +190,7 @@ function openGallery(record) {
   galleryRecord = record;
   activePhoto = record.cover;
   $('#gallery-title').textContent = record.name;
-  $('#gallery-meta').textContent = [record.type, record.source].filter(Boolean).join(' · ');
+  $('#gallery-meta').textContent = [record.type, ...recordSources(record)].join(' · ');
   $('#gallery-contributor').textContent = contributorText(record);
   $('#gallery-date').textContent = entryDate(record);
   downloadStatus.hidden = true;
