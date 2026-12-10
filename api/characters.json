@@ -16,7 +16,8 @@
       "#耄耋猫"
     ],
     "imageNames": [
-      "橘猫-双脚站立-白底全身.png",
+      "橘猫-双脚站立-透明底全身.png",
+      "全皮肤耄耋，尊贵哈气.jpg",
       "啊呀，骇死我哩！.jpg",
       "耄耋-表情.jpg",
       "耄耋-火焰尾巴.jpg",
@@ -24,6 +25,7 @@
     ],
     "images": [
       "/characters/maodie/standing.png",
+      "/characters/maodie/shelf.jpg",
       "/characters/maodie/standing-round.jpg",
       "/characters/maodie/reaction.jpg",
       "/characters/maodie/flame-tail.jpg",
