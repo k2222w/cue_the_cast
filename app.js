@@ -76,7 +76,7 @@ function entryDate(record) {
 }
 
 function contributorText(record) {
-  return '贡献人 · ' + (record.contributor?.trim() || '未填写');
+  return '填报人 · ' + (record.contributor?.trim() || '未填写');
 }
 
 function showHashtags(container, hashtags = []) {

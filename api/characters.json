@@ -1,5 +1,237 @@
 [
   {
+    "id": "delta-cat",
+    "name": "三角洲鼠鼠",
+    "type": "宠物IP",
+    "source": [
+      "抖音",
+      "小红书",
+      "Bilibili"
+    ],
+    "contributor": "@Yi Ding",
+    "createdAt": "2026-12-11T00:26:14.095Z",
+    "cover": 0,
+    "hashtags": [
+      "#鼠鼠",
+      "#鼠鼠我啊死到临头",
+      "#三角洲行动鼠鼠"
+    ],
+    "imageNames": [
+      "三角洲鼠鼠-透明首图.png",
+      "三角洲行动鼠鼠表情包分享_1_CRa0p_来自小红书网页版.jpg",
+      "表情包届顶流_谁还没有鼠鼠表情包_4.jpg",
+      "表情包届顶流_谁还没有鼠鼠表情包_7.jpg",
+      "表情包届顶流_谁还没有鼠鼠表情包_5.jpg",
+      "表情包届顶流_谁还没有鼠鼠表情包_2.jpg",
+      "表情包届顶流_谁还没有鼠鼠表情包_6.jpg",
+      "表情包届顶流_谁还没有鼠鼠表情包_14.jpg"
+    ],
+    "images": [
+      "/characters/delta-cat/cover.png",
+      "/characters/delta-cat/image-02.jpg",
+      "/characters/delta-cat/image-03.jpg",
+      "/characters/delta-cat/image-04.jpg",
+      "/characters/delta-cat/image-05.jpg",
+      "/characters/delta-cat/image-06.jpg",
+      "/characters/delta-cat/image-07.jpg",
+      "/characters/delta-cat/image-08.jpg"
+    ],
+    "hasCopyright": false
+  },
+  {
+    "id": "usagi",
+    "name": "乌萨奇",
+    "type": "官方IP",
+    "source": [
+      "影视游"
+    ],
+    "contributor": "@Yi Ding",
+    "createdAt": "2026-12-11T00:13:23.193Z",
+    "cover": 0,
+    "hashtags": [
+      "#chiikawa",
+      "#吉伊卡哇",
+      "#乌萨奇"
+    ],
+    "imageNames": [
+      "乌萨奇-透明首图.png",
+      "Chiikawa乌萨奇头像_4.jpg",
+      "Chiikawa乌萨奇头像_3.jpg",
+      "Chiikawa乌萨奇头像_2.jpg",
+      "Chiikawa乌萨奇头像_6.jpg",
+      "Chiikawa乌萨奇头像_5.jpg",
+      "Chiikawa乌萨奇头像_7.jpg",
+      "Chiikawa乌萨奇头像_9.jpg"
+    ],
+    "images": [
+      "/characters/usagi/cover.png",
+      "/characters/usagi/image-02.jpg",
+      "/characters/usagi/image-03.jpg",
+      "/characters/usagi/image-04.jpg",
+      "/characters/usagi/image-05.jpg",
+      "/characters/usagi/image-06.jpg",
+      "/characters/usagi/image-07.jpg",
+      "/characters/usagi/image-08.jpg"
+    ],
+    "hasCopyright": true
+  },
+  {
+    "id": "hachiware",
+    "name": "小八",
+    "type": "官方IP",
+    "source": [
+      "影视游"
+    ],
+    "contributor": "@Yi Ding",
+    "createdAt": "2026-12-11T00:10:44.384Z",
+    "cover": 0,
+    "hashtags": [
+      "#chiikawa",
+      "#吉伊卡哇",
+      "#小八"
+    ],
+    "imageNames": [
+      "小八-透明首图.png",
+      "小八头像__.__________.___2.jpg",
+      "小八头像__.__________.___3.jpg",
+      "小八头像__.__________.___4.jpg",
+      "小八头像__.__________.___5.jpg",
+      "小八头像__.__________.___6.jpg",
+      "小八头像__.__________.___7.jpg",
+      "小八宝宝_1.jpg",
+      "小八宝宝_3.jpg",
+      "小八宝宝_5.jpg",
+      "小八宝宝_6.jpg",
+      "小八宝宝_8.jpg"
+    ],
+    "images": [
+      "/characters/hachiware/cover.png",
+      "/characters/hachiware/image-02.jpg",
+      "/characters/hachiware/image-03.jpg",
+      "/characters/hachiware/image-04.jpg",
+      "/characters/hachiware/image-05.jpg",
+      "/characters/hachiware/image-06.jpg",
+      "/characters/hachiware/image-07.jpg",
+      "/characters/hachiware/image-08.jpg",
+      "/characters/hachiware/image-09.jpg",
+      "/characters/hachiware/image-10.jpg",
+      "/characters/hachiware/image-11.jpg",
+      "/characters/hachiware/image-12.jpg"
+    ],
+    "hasCopyright": true
+  },
+  {
+    "id": "chiikawa",
+    "name": "吉伊",
+    "type": "官方IP",
+    "source": [
+      "影视游"
+    ],
+    "contributor": "@Yi Ding",
+    "createdAt": "2026-12-11T00:08:09.940Z",
+    "cover": 0,
+    "hashtags": [
+      "#chiikawa",
+      "#吉伊卡哇",
+      "#吉伊"
+    ],
+    "imageNames": [
+      "吉伊-透明首图.png",
+      "吉伊太萌了__2.jpg",
+      "吉伊太萌了__3.jpg",
+      "吉伊太萌了__5.jpg",
+      "吉伊太萌了__6.jpg",
+      "_吉伊_话题___1.jpg",
+      "_吉伊_话题___5.jpg",
+      "_吉伊_话题___7.jpg",
+      "吉伊太萌了__7.jpg",
+      "吉伊太萌了__10.jpg",
+      "吉伊太萌了__11.jpg"
+    ],
+    "images": [
+      "/characters/chiikawa/cover.png",
+      "/characters/chiikawa/image-02.jpg",
+      "/characters/chiikawa/image-03.jpg",
+      "/characters/chiikawa/image-04.jpg",
+      "/characters/chiikawa/image-05.jpg",
+      "/characters/chiikawa/image-06.jpg",
+      "/characters/chiikawa/image-07.jpg",
+      "/characters/chiikawa/image-08.jpg",
+      "/characters/chiikawa/image-09.jpg",
+      "/characters/chiikawa/image-10.jpg",
+      "/characters/chiikawa/image-11.jpg"
+    ],
+    "hasCopyright": true
+  },
+  {
+    "id": "naiwa",
+    "name": "奶蛙",
+    "type": "抽象IP",
+    "source": [
+      "抖音",
+      "小红书",
+      "UGC"
+    ],
+    "contributor": "@王一丁",
+    "createdAt": "2026-12-11T00:02:25.242Z",
+    "cover": 0,
+    "hashtags": [
+      "#奶蛙",
+      "#奶蛙日常"
+    ],
+    "imageNames": [
+      "奶蛙-透明首图.png",
+      "奶蛋.jpg",
+      "奶蛙-沉思.jpg",
+      "奶蛙-表情.jpg",
+      "奶蛙-周一.jpg",
+      "奶蛙-姿势.jpg",
+      "奶鼠.jpg",
+      "奶蛙-抬脚.jpg"
+    ],
+    "images": [
+      "/characters/naiwa/cover.png",
+      "/characters/naiwa/egg.jpg",
+      "/characters/naiwa/thinking.jpg",
+      "/characters/naiwa/expression.jpg",
+      "/characters/naiwa/monday.jpg",
+      "/characters/naiwa/pose.jpg",
+      "/characters/naiwa/mouse.jpg",
+      "/characters/naiwa/step.jpg"
+    ],
+    "hasCopyright": true
+  },
+  {
+    "id": "chouju",
+    "name": "丑橘",
+    "type": "宠物IP",
+    "source": [
+      "抖音",
+      "小红书"
+    ],
+    "contributor": "@Yi Ding",
+    "createdAt": "2026-12-10T23:58:32.407Z",
+    "cover": 0,
+    "hashtags": [
+      "#丑橘猫",
+      "#丑猫",
+      "#橘猫"
+    ],
+    "imageNames": [
+      "丑橘-透明首图.png",
+      "丑橘-站姿.jpg",
+      "丑橘-抱头.png",
+      "丑橘-表情特写.jpg"
+    ],
+    "images": [
+      "/characters/chouju/cover.png",
+      "/characters/chouju/standing.jpg",
+      "/characters/chouju/hands-behind-head.png",
+      "/characters/chouju/close-up.jpg"
+    ],
+    "hasCopyright": false
+  },
+  {
     "id": "maodie",
     "name": "耄耋",
     "type": "宠物IP",
