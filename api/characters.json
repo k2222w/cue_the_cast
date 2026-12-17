@@ -1,5 +1,208 @@
 [
   {
+    "id": "pingu",
+    "name": "Pingu",
+    "type": "官方IP",
+    "source": [
+      "影视游"
+    ],
+    "contributor": "@Yi Ding",
+    "createdAt": "2026-12-17T23:58:13.507Z",
+    "cover": 0,
+    "hashtags": [
+      "#pingu企鹅",
+      "#pingu企鹅家族"
+    ],
+    "imageNames": [
+      "Pingu-透明首图.png",
+      "MV5BYTgxMGZkZDktZTA3NS00Mjc1LTg3NDgtM2U4ZWU5NWEzNjE3XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+      "🐧pingu：我有圣诞帽了！_4_大桃子Datozz_来自小红书网页版.jpg",
+      "🐧pingu：我有圣诞帽了！_6_大桃子Datozz_来自小红书网页版.jpg",
+      "image_pingu_pc.png",
+      "pingu来叨你！_2_重生之鼠鼠的大学生活_来自小红书网页版.jpg",
+      "一些啥啥pingu_1_122431_来自小红书网页版.jpg",
+      "大约在冬季🧣_1_旋风蛋饺_来自小红书网页版.jpg"
+    ],
+    "images": [
+      "/characters/pingu/cover.png",
+      "/characters/pingu/image-02.jpg",
+      "/characters/pingu/image-03.jpg",
+      "/characters/pingu/image-04.jpg",
+      "/characters/pingu/image-05.png",
+      "/characters/pingu/image-06.jpg",
+      "/characters/pingu/image-07.jpg",
+      "/characters/pingu/image-08.jpg"
+    ],
+    "hasCopyright": true,
+    "origin": "出自瑞士经典黏土定格动画《Pingu》，由动画师 Otmar Gutmann 等人创作"
+  },
+  {
+    "id": "faker-mouse",
+    "name": "大飞鼠",
+    "type": "抽象IP",
+    "source": [
+      "抖音"
+    ],
+    "contributor": "@Yi Ding",
+    "createdAt": "2026-12-17T23:52:53.810Z",
+    "cover": 0,
+    "hashtags": [
+      "#大飞鼠",
+      "#飞飞鼠",
+      "#faker憋笑"
+    ],
+    "imageNames": [
+      "大飞鼠-正面全身.png",
+      "Faker飞飞鼠_1_猫咪喵（自存）_来自小红书网页版.jpg",
+      "赛前应援换了个新头像，对吗？_1_飞鼠非鼠_来自小红书网页版.jpg",
+      "飞飞鼠 是什么梗？【梗科普】_2_梗科普_来自小红书网页版.jpg",
+      "酷奇马奇一给给___________faker _飞飞鼠 _大飞鼠 _大魔王_1.jpg"
+    ],
+    "images": [
+      "/characters/faker-mouse/cover.png",
+      "/characters/faker-mouse/image-02.jpg",
+      "/characters/faker-mouse/image-03.jpg",
+      "/characters/faker-mouse/image-04.jpg",
+      "/characters/faker-mouse/image-05.jpg"
+    ],
+    "hasCopyright": false,
+    "origin": "英雄联盟选手Faker憋笑表情包二创"
+  },
+  {
+    "id": "thanos",
+    "name": "扎啤灭霸",
+    "type": "抽象IP",
+    "source": [
+      "抖音"
+    ],
+    "contributor": "@Yi Ding",
+    "createdAt": "2026-12-17T23:48:23.706Z",
+    "cover": 0,
+    "hashtags": [
+      "#灭霸",
+      "#灭建国",
+      "#扎啤"
+    ],
+    "imageNames": [
+      "扎啤灭霸-正面全身.png",
+      "Screenshot 2026-12-17 at 2.24.18 PM.png",
+      "一眼万年的可爱头像_1_是你啊_来自小红书网页版.jpg",
+      "右划看灭霸变美过程_灭霸底子特好一美式小妞_灭霸日常 _灭霸的诱惑 _灭霸 _紫薯精灭霸 _爆改前后对比_1.jpg",
+      "灭霸美萌头像？_1_是你啊_来自小红书网页版.jpg",
+      "灭霸美萌头像？_4_是你啊_来自小红书网页版.jpg",
+      "灭霸美萌头像？_6_是你啊_来自小红书网页版.jpg",
+      "_1_🤘_来自小红书网页版.jpg"
+    ],
+    "images": [
+      "/characters/thanos/cover.png",
+      "/characters/thanos/image-02.png",
+      "/characters/thanos/image-03.jpg",
+      "/characters/thanos/image-04.jpg",
+      "/characters/thanos/image-05.jpg",
+      "/characters/thanos/image-06.jpg",
+      "/characters/thanos/image-07.jpg",
+      "/characters/thanos/image-08.jpg"
+    ],
+    "hasCopyright": false,
+    "origin": "中文互联网灭霸低质二创"
+  },
+  {
+    "id": "horse",
+    "name": "马",
+    "type": "宠物IP",
+    "source": [
+      "TikTok",
+      "其他"
+    ],
+    "contributor": "@Yi Ding",
+    "createdAt": "2026-12-17T23:42:59.689Z",
+    "cover": 0,
+    "hashtags": [
+      "#horse",
+      "#viralhorse"
+    ],
+    "imageNames": [
+      "马-透明首图.png",
+      "马-躺姿.jpg",
+      "马-轮椅.jpg",
+      "马-翅膀.jpg",
+      "马-电脑.jpg",
+      "马-坐姿.jpg"
+    ],
+    "images": [
+      "/characters/horse/cover.png",
+      "/characters/horse/reclining.jpg",
+      "/characters/horse/wheelchair.jpg",
+      "/characters/horse/fairy.jpg",
+      "/characters/horse/computer.jpg",
+      "/characters/horse/sitting.jpg"
+    ],
+    "hasCopyright": false,
+    "origin": "网友自发，无统一来源"
+  },
+  {
+    "id": "glorp",
+    "name": "外星小猫 Glorp",
+    "type": "宠物IP",
+    "source": [
+      "TikTok",
+      "UGC",
+      "其他"
+    ],
+    "contributor": "@Yi Ding",
+    "createdAt": "2026-12-17T23:38:06.732Z",
+    "cover": 0,
+    "hashtags": [
+      "#aliencat",
+      "#glorp"
+    ],
+    "imageNames": [
+      "外星小猫 Glorp-透明首图.png",
+      "外星小猫-眼镜.jpg",
+      "外星小猫-敬礼.jpg",
+      "外星小猫-跳舞.jpg",
+      "外星小猫-眨眼.jpg",
+      "外星小猫-截图.png"
+    ],
+    "images": [
+      "/characters/glorp/cover.png",
+      "/characters/glorp/glasses.jpg",
+      "/characters/glorp/salute.jpg",
+      "/characters/glorp/dance.jpg",
+      "/characters/glorp/wink.jpg",
+      "/characters/glorp/screenshot.png"
+    ],
+    "hasCopyright": false,
+    "origin": "源自于海外“外星人梗图”（Alien-posting），指网友把所有宠物都P成绿色外星人的一次trend"
+  },
+  {
+    "id": "meimei",
+    "name": "雪豹 MeiMei",
+    "type": "宠物IP",
+    "source": [
+      "TikTok"
+    ],
+    "contributor": "@Yi Ding",
+    "createdAt": "2026-12-17T23:34:10.038Z",
+    "cover": 0,
+    "hashtags": [
+      "#meimei",
+      "#snowleopard"
+    ],
+    "imageNames": [
+      "雪豹 MeiMei-透明首图.png",
+      "雪豹 MeiMei-厨房.png",
+      "雪豹 MeiMei-火锅.png"
+    ],
+    "images": [
+      "/characters/meimei/cover.png",
+      "/characters/meimei/kitchen.png",
+      "/characters/meimei/hotpot.png"
+    ],
+    "hasCopyright": false,
+    "origin": "日本石川动物园的真实雌性雪豹 Himmel（ヒメル）与中国网红猫 Mei Mei（Tole Tole Cat）的结合"
+  },
+  {
     "id": "myaku-myaku",
     "name": "脉脉 MYAKU-MYAKU",
     "type": "官方IP",
