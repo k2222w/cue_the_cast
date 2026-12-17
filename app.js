@@ -199,6 +199,9 @@ function openGallery(record) {
   $('#gallery-meta').textContent = [record.type, ...recordSources(record)].join(' · ');
   $('#gallery-contributor').textContent = contributorText(record);
   $('#gallery-date').textContent = entryDate(record);
+  const origin = record.origin?.trim() ?? '';
+  $('#gallery-origin-text').textContent = origin;
+  $('#gallery-origin').hidden = !origin;
   downloadStatus.hidden = true;
   downloadButton.disabled = downloading || !record.images.length;
   showHashtags($('#gallery-hashtags'), record.hashtags);

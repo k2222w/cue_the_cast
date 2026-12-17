@@ -6,6 +6,7 @@ export const demo = {
   name: 'Suica 紫色兔子',
   type: '官方IP',
   source: '小红书',
+  origin: '日本铁路公司JR东日本Suica交通卡现任吉祥物',
   contributor: '@Yi Ding',
   createdAt: '2026-12-07T08:00:00.000Z',
   cover: 0,

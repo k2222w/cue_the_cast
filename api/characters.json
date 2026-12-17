@@ -31,7 +31,8 @@
       "/characters/myaku-myaku/image-05.jpg",
       "/characters/myaku-myaku/image-06.jpg"
     ],
-    "hasCopyright": true
+    "hasCopyright": true,
+    "origin": "日本大阪世博会吉祥物"
   },
   {
     "id": "suica-penguin",
@@ -72,7 +73,8 @@
       "/characters/suica-penguin/suica-penguin-08.jpg",
       "/characters/suica-penguin/suica-penguin-09.jpg"
     ],
-    "hasCopyright": true
+    "hasCopyright": true,
+    "origin": "日本铁路公司JR东日本Suica交通卡前任吉祥物"
   },
   {
     "id": "delta-cat",
@@ -111,7 +113,8 @@
       "/characters/delta-cat/image-07.jpg",
       "/characters/delta-cat/image-08.jpg"
     ],
-    "hasCopyright": false
+    "hasCopyright": false,
+    "origin": "原型是网红橘猫 Swag Cat ，源自 Instagram 账号 @swgcat（已停用），后被玩家二创成鼠鼠形象"
   },
   {
     "id": "usagi",
@@ -148,7 +151,8 @@
       "/characters/usagi/image-07.jpg",
       "/characters/usagi/image-08.jpg"
     ],
-    "hasCopyright": true
+    "hasCopyright": true,
+    "origin": "日本漫画吉伊卡哇 (Chiikawa)角色"
   },
   {
     "id": "hachiware",
@@ -193,7 +197,8 @@
       "/characters/hachiware/image-11.jpg",
       "/characters/hachiware/image-12.jpg"
     ],
-    "hasCopyright": true
+    "hasCopyright": true,
+    "origin": "日本漫画吉伊卡哇 (Chiikawa)角色"
   },
   {
     "id": "chiikawa",
@@ -236,7 +241,8 @@
       "/characters/chiikawa/image-10.jpg",
       "/characters/chiikawa/image-11.jpg"
     ],
-    "hasCopyright": true
+    "hasCopyright": true,
+    "origin": "日本漫画吉伊卡哇 (Chiikawa)角色"
   },
   {
     "id": "naiwa",
@@ -274,7 +280,8 @@
       "/characters/naiwa/mouse.jpg",
       "/characters/naiwa/step.jpg"
     ],
-    "hasCopyright": true
+    "hasCopyright": true,
+    "origin": "网名为“纲手[百豪]”的网友在星野AI平台上尝试创建一个奶龙主题的AI智能体时意外生成的形象"
   },
   {
     "id": "chouju",
@@ -304,7 +311,8 @@
       "/characters/chouju/hands-behind-head.png",
       "/characters/chouju/close-up.jpg"
     ],
-    "hasCopyright": false
+    "hasCopyright": false,
+    "origin": "来自东南亚的橘猫，它的主人是外网博主 @Wakidun Klontong"
   },
   {
     "id": "maodie",
@@ -338,6 +346,7 @@
       "/characters/maodie/flame-tail.jpg",
       "/characters/maodie/apple.jpg"
     ],
-    "hasCopyright": false
+    "hasCopyright": false,
+    "origin": "出自博主“自手套马犬旺财Q”在2024年发布一系列视频"
   }
 ]
