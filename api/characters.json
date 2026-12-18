@@ -1,5 +1,37 @@
 [
   {
+    "id": "uncle-jimbo",
+    "name": "Uncle Jimbo",
+    "type": "抽象IP",
+    "source": [
+      "TikTok"
+    ],
+    "contributor": "@Yi Ding",
+    "createdAt": "2026-12-18T23:51:50.181Z",
+    "cover": 0,
+    "hashtags": [
+      "#unclejimbo"
+    ],
+    "imageNames": [
+      "Uncle Jimbo.png",
+      "images (5).jpeg",
+      "images (7).jpeg",
+      "images (11).jpeg",
+      "navOlu3KaB9459I_.jpg",
+      "AYgdF2LlsAeAoD8N.jpg"
+    ],
+    "images": [
+      "/characters/uncle-jimbo/cover.png",
+      "/characters/uncle-jimbo/image-02.jpeg",
+      "/characters/uncle-jimbo/image-03.jpeg",
+      "/characters/uncle-jimbo/image-04.jpeg",
+      "/characters/uncle-jimbo/image-05.jpg",
+      "/characters/uncle-jimbo/image-06.jpg"
+    ],
+    "hasCopyright": true,
+    "origin": "来自 TikTok 账号 @unclejimbo.vr 创作的形象"
+  },
+  {
     "id": "sumikko-gurashi",
     "name": "角落生物",
     "type": "官方IP",
