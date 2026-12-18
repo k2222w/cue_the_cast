@@ -101,10 +101,12 @@ function card(record) {
   art.append(coverImage);
   if (softEdgeIds.has(record.id)) {
     cover.classList.add('cover-soft-edge');
-    const blur = image(coverUrl, '');
-    blur.className = 'cover-blur';
-    blur.loading = 'lazy';
-    art.append(blur);
+    for (const strength of ['soft', 'strong']) {
+      const blur = image(coverUrl, '');
+      blur.className = 'cover-blur cover-blur-' + strength;
+      blur.loading = 'lazy';
+      art.append(blur);
+    }
   }
   cover.append(art);
 
@@ -131,8 +133,8 @@ function card(record) {
   return container;
 }
 
-function shelf(title, items, { preview = false, moreUrl, count } = {}) {
-  const section = element('section', 'library-section');
+function shelf(title, items, { preview = false, featured = false, moreUrl, count } = {}) {
+  const section = element('section', featured ? 'library-section featured-section' : 'library-section');
   section.setAttribute('aria-label', title);
   const heading = element('div', 'section-heading');
   heading.append(element('h2', '', title));
@@ -174,7 +176,7 @@ function render() {
   }
 
   const featured = featuredIds.map(id => records.find(record => record.id === id)).filter(Boolean);
-  const sections = [shelf('当期热门', featured, { preview: true })];
+  const sections = [shelf('当期热门', featured, { preview: true, featured: true })];
   for (const [key, title] of categories) {
     const entries = records.filter(record => record.type === title).slice(0, 5);
     sections.push(shelf(title, entries, { preview: true, moreUrl: '?type=' + key }));
