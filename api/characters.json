@@ -1,5 +1,40 @@
 [
   {
+    "id": "cj",
+    "name": "CJ",
+    "type": "官方IP",
+    "source": [
+      "影视游"
+    ],
+    "contributor": "@Yi Ding",
+    "createdAt": "2026-12-18T01:00:04.413Z",
+    "cover": 0,
+    "hashtags": [
+      "#gta",
+      "#cj",
+      "#gtasa",
+      "#圣安地列斯"
+    ],
+    "imageNames": [
+      "CJ-经典全身透明底.png",
+      "AI照片转绘｜在GTA的日常 🍔_1_酥叔叔💫_来自小红书网页版.jpg",
+      "AI照片转绘｜在GTA的日常 🍔_4_酥叔叔💫_来自小红书网页版.jpg",
+      "AI照片转绘｜在GTA的日常 🍔_5_酥叔叔💫_来自小红书网页版.jpg",
+      "我的屌丝日常belike：_1_芒果花蜜_来自小红书网页版.jpg",
+      "算法工程师日常be like_1_Jay_来自小红书网页版.jpg"
+    ],
+    "images": [
+      "/characters/cj/cover.png",
+      "/characters/cj/image-02.jpg",
+      "/characters/cj/image-03.jpg",
+      "/characters/cj/image-04.jpg",
+      "/characters/cj/image-05.jpg",
+      "/characters/cj/image-06.jpg"
+    ],
+    "hasCopyright": true,
+    "origin": "游戏GTA圣安地列斯男主"
+  },
+  {
     "id": "pingu",
     "name": "Pingu",
     "type": "官方IP",
