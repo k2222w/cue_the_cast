@@ -1,5 +1,299 @@
 [
   {
+    "id": "sumikko-gurashi",
+    "name": "角落生物",
+    "type": "官方IP",
+    "source": [],
+    "contributor": "@康旭婷",
+    "createdAt": "2026-12-18T23:11:48.011Z",
+    "cover": 0,
+    "hashtags": [
+      "#角落生物",
+      "#sanx",
+      "#绿鹅"
+    ],
+    "imageNames": [
+      "角落生物.png",
+      "01.jpg",
+      "02.jpg",
+      "03.jpg",
+      "04.jpg",
+      "05.jpg",
+      "06.jpg",
+      "07.jpg",
+      "08.jpg"
+    ],
+    "images": [
+      "/characters/sumikko-gurashi/cover.png",
+      "/characters/sumikko-gurashi/image-02.jpg",
+      "/characters/sumikko-gurashi/image-03.jpg",
+      "/characters/sumikko-gurashi/image-04.jpg",
+      "/characters/sumikko-gurashi/image-05.jpg",
+      "/characters/sumikko-gurashi/image-06.jpg",
+      "/characters/sumikko-gurashi/image-07.jpg",
+      "/characters/sumikko-gurashi/image-08.jpg",
+      "/characters/sumikko-gurashi/image-09.jpg"
+    ],
+    "hasCopyright": true,
+    "origin": "日本 San-X 公司于 2012 年 9 月推出的原创角色 IP，创作者是插画师横沟友里（よこみぞゆり），源于她大学时期画在笔记本角落里的涂鸦，灵感来自人们待在角落时的安全感"
+  },
+  {
+    "id": "anpanman",
+    "name": "面包超人",
+    "type": "官方IP",
+    "source": [],
+    "contributor": "@康旭婷",
+    "createdAt": "2026-12-18T22:53:33.089Z",
+    "cover": 0,
+    "hashtags": [
+      "#面包超人",
+      "#apanman"
+    ],
+    "imageNames": [
+      "面包超人.png",
+      "048e23c07d2bab2496412479f5e76b57.jpg",
+      "c7938c286baac5bfe1161285d5e66188.jpg",
+      "e12c9fee2cefb790c6253272f3fc005b.jpg"
+    ],
+    "images": [
+      "/characters/anpanman/cover.png",
+      "/characters/anpanman/image-02.jpg",
+      "/characters/anpanman/image-03.jpg",
+      "/characters/anpanman/image-04.jpg"
+    ],
+    "hasCopyright": true,
+    "origin": "于1973年正式出版绘本，由日本绘本作家柳濑嵩创作，1988年动画开播，是日本国民级热门动画"
+  },
+  {
+    "id": "mofusand",
+    "name": "鲨鱼猫 Mofusand",
+    "type": "官方IP",
+    "source": [],
+    "contributor": "@康旭婷",
+    "createdAt": "2026-12-18T22:50:13.363Z",
+    "cover": 0,
+    "hashtags": [
+      "#鲨鱼猫",
+      "#猫福姗迪"
+    ],
+    "imageNames": [
+      "鲨鱼猫 Mofusand.png",
+      "07d7b56c7ce10a05247181f6fd58c4a9.jpg",
+      "916dd9cb9c240be4503fd66139c0c60c.jpg",
+      "64648cce578431f29f654cc485c131c5.jpg",
+      "a85ae1c527eb7dac70def700ffbea69a.jpg",
+      "d667c6f140f314f97ce73fde0b8084f4.jpg"
+    ],
+    "images": [
+      "/characters/mofusand/cover.png",
+      "/characters/mofusand/image-02.jpg",
+      "/characters/mofusand/image-03.jpg",
+      "/characters/mofusand/image-04.jpg",
+      "/characters/mofusand/image-05.jpg",
+      "/characters/mofusand/image-06.jpg"
+    ],
+    "hasCopyright": true,
+    "origin": "日本插画家 Juno 创作的 Mofusand 角色"
+  },
+  {
+    "id": "my-melody",
+    "name": "美乐蒂",
+    "type": "官方IP",
+    "source": [],
+    "contributor": "@康旭婷",
+    "createdAt": "2026-12-18T22:48:04.134Z",
+    "cover": 0,
+    "hashtags": [
+      "#美乐蒂",
+      "#mymelody",
+      "#三丽鸥"
+    ],
+    "imageNames": [
+      "美乐蒂.png",
+      "01.jpg",
+      "02.jpg",
+      "03.jpg",
+      "05.jpg",
+      "06.jpg",
+      "07.jpg"
+    ],
+    "images": [
+      "/characters/my-melody/cover.png",
+      "/characters/my-melody/image-02.jpg",
+      "/characters/my-melody/image-03.jpg",
+      "/characters/my-melody/image-04.jpg",
+      "/characters/my-melody/image-05.jpg",
+      "/characters/my-melody/image-06.jpg",
+      "/characters/my-melody/image-07.jpg"
+    ],
+    "hasCopyright": true,
+    "origin": "日本三丽鸥角色IP"
+  },
+  {
+    "id": "pompompurin",
+    "name": "布丁狗",
+    "type": "官方IP",
+    "source": [],
+    "contributor": "@康旭婷",
+    "createdAt": "2026-12-18T22:45:46.332Z",
+    "cover": 0,
+    "hashtags": [
+      "#布丁狗",
+      "#pompompuri",
+      "#三丽鸥"
+    ],
+    "imageNames": [
+      "布丁狗.png",
+      "01.jpg",
+      "02.jpg",
+      "03.jpg",
+      "04.jpg",
+      "05.jpg",
+      "06.jpg"
+    ],
+    "images": [
+      "/characters/pompompurin/cover.png",
+      "/characters/pompompurin/image-02.jpg",
+      "/characters/pompompurin/image-03.jpg",
+      "/characters/pompompurin/image-04.jpg",
+      "/characters/pompompurin/image-05.jpg",
+      "/characters/pompompurin/image-06.jpg",
+      "/characters/pompompurin/image-07.jpg"
+    ],
+    "hasCopyright": true,
+    "origin": "日本三丽鸥角色IP"
+  },
+  {
+    "id": "kuromi",
+    "name": "酷洛米",
+    "type": "官方IP",
+    "source": [],
+    "contributor": "@康旭婷",
+    "createdAt": "2026-12-18T22:44:14.581Z",
+    "cover": 0,
+    "hashtags": [
+      "#酷洛米",
+      "#kuromi",
+      "#三丽鸥"
+    ],
+    "imageNames": [
+      "酷洛米.png",
+      "01.jpg",
+      "02.jpg",
+      "03.jpg",
+      "04.jpg",
+      "05.jpg",
+      "06.jpg",
+      "07.jpg"
+    ],
+    "images": [
+      "/characters/kuromi/cover.png",
+      "/characters/kuromi/image-02.jpg",
+      "/characters/kuromi/image-03.jpg",
+      "/characters/kuromi/image-04.jpg",
+      "/characters/kuromi/image-05.jpg",
+      "/characters/kuromi/image-06.jpg",
+      "/characters/kuromi/image-07.jpg",
+      "/characters/kuromi/image-08.jpg"
+    ],
+    "hasCopyright": true,
+    "origin": "日本三丽鸥角色IP"
+  },
+  {
+    "id": "cinnamoroll",
+    "name": "大耳狗",
+    "type": "官方IP",
+    "source": [],
+    "contributor": "@康旭婷",
+    "createdAt": "2026-12-18T22:40:42.643Z",
+    "cover": 0,
+    "hashtags": [
+      "#大耳狗",
+      "#玉桂狗",
+      "#三丽鸥玉桂狗"
+    ],
+    "imageNames": [
+      "大耳狗.png",
+      "01.jpg",
+      "02.jpg",
+      "03.jpg",
+      "04.jpg",
+      "05.jpg",
+      "06.jpg"
+    ],
+    "images": [
+      "/characters/cinnamoroll/cover.png",
+      "/characters/cinnamoroll/image-02.jpg",
+      "/characters/cinnamoroll/image-03.jpg",
+      "/characters/cinnamoroll/image-04.jpg",
+      "/characters/cinnamoroll/image-05.jpg",
+      "/characters/cinnamoroll/image-06.jpg",
+      "/characters/cinnamoroll/image-07.jpg"
+    ],
+    "hasCopyright": true,
+    "origin": "日本三丽鸥角色IP"
+  },
+  {
+    "id": "clapping-cat",
+    "name": "呲牙黑猫",
+    "type": "宠物IP",
+    "source": [
+      "Instagram"
+    ],
+    "contributor": "@康旭婷",
+    "createdAt": "2026-12-18T22:36:51.619Z",
+    "cover": 0,
+    "hashtags": [
+      "#黑猫",
+      "#clappingcat",
+      "#鼓掌黑猫"
+    ],
+    "imageNames": [
+      "呲牙黑猫.png",
+      "img_v3_0218g_0fffa112-434a-4837-a7b3-5e11ee5380iz.jpg",
+      "img_v3_0218g_c9900a03-8500-4674-94d2-3fbffb4d26iz.jpg",
+      "UpXlbuybgoLpoNxpUeomitbEyTd.png"
+    ],
+    "images": [
+      "/characters/clapping-cat/cover.png",
+      "/characters/clapping-cat/image-02.jpg",
+      "/characters/clapping-cat/image-03.jpg",
+      "/characters/clapping-cat/image-04.png"
+    ],
+    "hasCopyright": false,
+    "origin": "出自 Instagram 上的博主 aleksandr_kim"
+  },
+  {
+    "id": "knight-kitten",
+    "name": "骑士小猫",
+    "type": "宠物IP",
+    "source": [],
+    "contributor": "@康旭婷",
+    "createdAt": "2026-12-18T22:32:00.266Z",
+    "cover": 0,
+    "hashtags": [
+      "#骑士小猫"
+    ],
+    "imageNames": [
+      "骑士小猫.png",
+      "01.jpg",
+      "02.jpg",
+      "03.jpg",
+      "04.jpg",
+      "05.jpg"
+    ],
+    "images": [
+      "/characters/knight-kitten/cover.png",
+      "/characters/knight-kitten/image-02.jpg",
+      "/characters/knight-kitten/image-03.jpg",
+      "/characters/knight-kitten/image-04.jpg",
+      "/characters/knight-kitten/image-05.jpg",
+      "/characters/knight-kitten/image-06.jpg"
+    ],
+    "hasCopyright": false,
+    "origin": "最初由海外 AI 创作者 sickmanai 创作"
+  },
+  {
     "id": "cj",
     "name": "CJ",
     "type": "官方IP",
