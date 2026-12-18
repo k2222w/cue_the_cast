@@ -192,25 +192,16 @@ h2 { font-weight:700; letter-spacing:-.038em; font-size:1.375rem; line-height:1.
 .card-open { position:absolute; inset:0; width:100%; border:0; padding:0; border-radius:inherit; background:transparent; }
 .card-open:focus-visible { outline-offset:-4px; }
 .cover { width:100%; height:var(--cover-height); flex:none; overflow:hidden; padding:14px 10px; }
-.cover-art { position:relative; height:100%; }
 .cover img { width:100%; height:100%; display:block; object-fit:contain; }
-.cover-soft-edge img { object-position:center bottom; }
-/* Blend from sharp detail into increasingly diffused color along the crop. */
-.cover-soft-edge .cover-art { mask-image:linear-gradient(#000 86%,rgb(0 0 0 / .7) 94%,transparent 100%); }
-.cover-soft-edge img:first-child { mask-image:linear-gradient(#000 54%,rgb(0 0 0 / .7) 66%,transparent 83%); }
-.cover-blur { position:absolute; inset:0; }
-.cover-blur-soft {
-  filter:blur(6px);
-  mask-image:linear-gradient(transparent 53%,#000 79%,transparent 96%);
-}
-.cover-blur-strong {
-  filter:blur(16px) saturate(1.12);
-  mask-image:linear-gradient(transparent 65%,rgb(0 0 0 / .8) 84%,#000 96%);
+.cover-soft-edge img {
+  object-position:center bottom;
+  mask-image:linear-gradient(#000 86%, transparent 100%);
 }
 .card-details { display:flex; flex:1; flex-direction:column; padding:13px 12px 11px; }
 .card-details h3 { font-size:1rem; margin:0 0 9px; letter-spacing:-.032em; overflow-wrap:anywhere; }
 .tags { display:flex; flex-wrap:wrap; gap:7px; }
-.tag { border-radius:8px; padding:4px 8px; font-size:.8125rem; font-weight:600; color:#20526b; background:#e3f3fb; }
+.tag,.copyright-chip { border-radius:999px; padding:3px 9px; font-size:.8125rem; line-height:1.35; }
+.tag { font-weight:600; color:#20526b; background:#e3f3fb; }
 .card-contributor,.card-date { color:var(--muted); font-size:.8125rem; line-height:1.45; overflow-wrap:anywhere; }
 .card-contributor { margin-top:8px; }
 .card-date { margin-top:3px; }
@@ -218,7 +209,7 @@ h2 { font-weight:700; letter-spacing:-.038em; font-size:1.375rem; line-height:1.
 .card-details .hashtags { margin-top:6px; }
 .hashtag { overflow-wrap:anywhere; }
 .card-bottom { display:flex; flex-wrap:wrap; align-items:center; gap:5px; margin-top:auto; padding-top:10px; }
-.copyright-chip { display:inline-flex; flex:none; align-items:center; padding:3px 9px; border-radius:999px; font-size:.8125rem; font-weight:650; line-height:1.35; white-space:nowrap; }
+.copyright-chip { display:inline-flex; flex:none; align-items:center; font-weight:650; white-space:nowrap; }
 .copyright-chip[data-copyright="yes"] { background:#fff0b6; color:#6b490b; }
 .copyright-chip[data-copyright="no"] { background:#d7f1de; color:#215a37; }
 .gallery-title-row { display:flex; flex-wrap:wrap; align-items:center; gap:7px; }

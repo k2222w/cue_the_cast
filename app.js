@@ -94,21 +94,10 @@ function setCopyrightChip(chip, record) {
 function card(record) {
   const container = element('article', 'card');
   const cover = element('div', 'cover');
-  const coverUrl = record.images[record.cover];
-  const art = element('div', 'cover-art');
-  const coverImage = image(coverUrl, record.name + '首图');
+  const coverImage = image(record.images[record.cover], record.name + '首图');
   coverImage.loading = 'lazy';
-  art.append(coverImage);
-  if (softEdgeIds.has(record.id)) {
-    cover.classList.add('cover-soft-edge');
-    for (const strength of ['soft', 'strong']) {
-      const blur = image(coverUrl, '');
-      blur.className = 'cover-blur cover-blur-' + strength;
-      blur.loading = 'lazy';
-      art.append(blur);
-    }
-  }
-  cover.append(art);
+  if (softEdgeIds.has(record.id)) cover.classList.add('cover-soft-edge');
+  cover.append(coverImage);
 
   const details = element('div', 'card-details');
   const tags = element('div', 'tags');
