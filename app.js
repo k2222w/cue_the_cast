@@ -237,6 +237,22 @@ gallery.addEventListener('keydown', event => {
   setGalleryPhoto(activePhoto + (event.key === 'ArrowRight' ? 1 : -1));
 });
 
+function isGalleryBackdrop(event) {
+  if (event.target !== gallery) return false;
+  const { left, top, right, bottom } = gallery.getBoundingClientRect();
+  return event.clientX < left || event.clientX >= right
+    || event.clientY < top || event.clientY >= bottom;
+}
+
+let pointerStartedOnBackdrop = false;
+gallery.addEventListener('pointerdown', event => {
+  pointerStartedOnBackdrop = isGalleryBackdrop(event);
+});
+gallery.addEventListener('click', event => {
+  if (pointerStartedOnBackdrop && isGalleryBackdrop(event)) gallery.close();
+  pointerStartedOnBackdrop = false;
+});
+
 gallery.querySelector('[data-close]').addEventListener('click', () => gallery.close());
 
 const downloadButton = $('#gallery-download');
