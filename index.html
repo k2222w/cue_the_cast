@@ -7,8 +7,8 @@
   <meta name="description" content="收集与浏览团队的 AI 视频角色素材。">
   <title>Cue the Cast</title>
   <link rel="icon" type="image/png" sizes="64x64" href="./favicon.png">
-  <link rel="stylesheet" href="./style.css?v=gallery-2">
-  <script type="module" src="./app.js?v=gallery-2"></script>
+  <link rel="stylesheet" href="./style.css?v=library-4">
+  <script type="module" src="./app.js?v=library-3"></script>
 </head>
 <body>
   <svg class="sticker-filters" aria-hidden="true" focusable="false" width="0" height="0">
@@ -48,18 +48,13 @@
         </div>
       </div>
     </section>
-    <section class="library" aria-labelledby="library-title">
+    <section class="library" aria-label="角色库">
       <div class="toolbar">
-        <div class="filters" role="group" aria-label="筛选角色">
-          <label class="filter"><span data-icon="category" aria-hidden="true"></span><select id="type-filter" aria-label="类型"></select><span data-icon="down" aria-hidden="true"></span></label>
-          <label class="filter"><span data-icon="source" aria-hidden="true"></span><select id="source-filter" aria-label="来源"></select><span data-icon="down" aria-hidden="true"></span></label>
-          <label class="filter"><span data-icon="calendar" aria-hidden="true"></span><select id="date-filter" aria-label="入库时间"><option value="">入库时间 · 所有</option><option value="30">近30天</option><option value="180">近半年</option></select><span data-icon="down" aria-hidden="true"></span></label>
-        </div>
+        <a class="back-link" id="back-home" href="./" hidden><span data-icon="left" aria-hidden="true"></span>返回首页</a>
         <label class="search"><span data-icon="search" aria-hidden="true"></span><input type="search" id="search" placeholder="搜索角色…" aria-label="搜索角色"></label>
       </div>
-      <div class="section-heading"><h2 id="library-title">全部角色</h2><span id="count" aria-live="polite"></span></div>
       <div id="library-status" role="status" hidden></div>
-      <div class="cards" id="cards"></div>
+      <div id="library-content"></div>
     </section>
   </main>
   <dialog id="gallery" aria-labelledby="gallery-title">

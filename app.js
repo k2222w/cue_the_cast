@@ -1,12 +1,8 @@
-import { types, sources, demo } from './catalog.js';
+import { demo } from './catalog.js';
 import { makeZip } from './zip.js';
 
 // Icon paths from Tabler Icons (MIT).
 const paths = {
-  category: '<path d="M4 4h6v6H4zm10 0h6v6h-6zM4 14h6v6H4zm10 0h6v6h-6z"/>',
-  source: '<path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07L11.75 5.2m2.25 5.8a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.72-1.72"/>',
-  calendar: '<path d="M8 4v4m8-4v4M4 10h16"/><rect x="4" y="6" width="16" height="15" rx="2"/>',
-  down: '<path d="m6 9 6 6 6-6"/>',
   left: '<path d="m15 6-6 6 6 6"/>',
   right: '<path d="m9 6 6 6-6 6"/>',
   search: '<circle cx="10" cy="10" r="6"/><path d="m15 15 5 5"/>',
@@ -50,21 +46,22 @@ function button(css, label) {
   node.setAttribute('aria-label', label);
   return node;
 }
-function fillOptions(select, label, values) {
-  select.add(new Option(label, ''));
-  for (const value of values) select.add(new Option(value, value));
-}
-
-const filterType = $('#type-filter');
-const filterSource = $('#source-filter');
-const filterDate = $('#date-filter');
+const categories = new Map([
+  ['pet', '宠物IP'],
+  ['abstract', '抽象IP'],
+  ['official', '官方IP'],
+  ['real', '真人IP'],
+]);
+const featuredIds = ['suica', 'maodie', 'chouju', 'naiwa', 'thanos'];
+const softEdgeIds = new Set(['glorp', 'meimei', 'delta-cat', 'horse']);
+const route = new URLSearchParams(location.search);
+const category = categories.get(route.get('type'));
+const home = !category && route.get('view') !== 'all';
 const search = $('#search');
-const filterControls = [filterType, filterSource, filterDate, search];
-fillOptions(filterType, '类型 · 所有', types);
-fillOptions(filterSource, '来源 · 所有', sources);
-for (const control of filterControls) {
-  control.addEventListener(control === search ? 'input' : 'change', render);
-}
+$('.intro').hidden = !home;
+$('.library').classList.toggle('library-subpage', !home);
+$('#back-home').hidden = home;
+search.addEventListener('input', render);
 
 let records = [demo];
 let loadError = false;
@@ -97,11 +94,23 @@ function setCopyrightChip(chip, record) {
 function card(record) {
   const container = element('article', 'card');
   const cover = element('div', 'cover');
-  cover.append(image(record.images[record.cover], record.name + '首图'));
+  const coverUrl = record.images[record.cover];
+  const art = element('div', 'cover-art');
+  const coverImage = image(coverUrl, record.name + '首图');
+  coverImage.loading = 'lazy';
+  art.append(coverImage);
+  if (softEdgeIds.has(record.id)) {
+    cover.classList.add('cover-soft-edge');
+    const blur = image(coverUrl, '');
+    blur.className = 'cover-blur';
+    blur.loading = 'lazy';
+    art.append(blur);
+  }
+  cover.append(art);
 
   const details = element('div', 'card-details');
   const tags = element('div', 'tags');
-  tags.append(element('span', 'tag', record.type), ...recordSources(record).map(source => element('span', 'tag', source)));
+  tags.append(element('span', 'tag', record.type));
   const contributor = element('p', 'card-contributor', contributorText(record));
   const date = element('p', 'card-date', entryDate(record));
   const hashtags = element('div', 'hashtags');
@@ -122,53 +131,65 @@ function card(record) {
   return container;
 }
 
-function filterTitle(hasKeywords) {
-  const type = filterType.value;
-  const source = filterSource.value;
-  const date = filterDate.value ? filterDate.selectedOptions[0].textContent : '';
-  const selected = [type, source, date].filter(Boolean);
-  if (selected.length > 1) return selected.join(' · ');
-  if (type) return type;
-  if (source) return source + '角色';
-  if (date) return date + '入库的角色';
-  return hasKeywords ? '搜索结果' : '全部角色';
-}
-
-function timeBoundary(value) {
-  const date = new Date();
-  if (value === '30') return date.setDate(date.getDate() - 30);
-  if (!value) return -Infinity;
-  const originalDay = date.getDate();
-  date.setDate(1);
-  date.setMonth(date.getMonth() - 6);
-  const lastDay = new Date(date.getFullYear(), date.getMonth() + 1, 0).getDate();
-  return date.setDate(Math.min(originalDay, lastDay));
+function shelf(title, items, { preview = false, moreUrl, count } = {}) {
+  const section = element('section', 'library-section');
+  section.setAttribute('aria-label', title);
+  const heading = element('div', 'section-heading');
+  heading.append(element('h2', '', title));
+  if (count !== undefined) heading.append(element('span', 'section-count', count + ' 个角色'));
+  if (moreUrl) {
+    const more = element('a', 'section-more', '查看更多');
+    more.href = moreUrl;
+    more.setAttribute('aria-label', '查看更多' + title);
+    more.append(icon('right'));
+    heading.append(more);
+  }
+  section.append(heading);
+  if (items.length) {
+    const cards = element('div', preview ? 'cards shelf-cards' : 'cards');
+    cards.append(...items.map(card));
+    section.append(cards);
+  } else if (!pending && !loadError) {
+    section.append(element('p', 'section-empty', preview || !search.value.trim() ? '暂无角色' : '没有匹配的角色'));
+  }
+  return section;
 }
 
 function render() {
   const keywords = search.value.toLocaleLowerCase().trim().split(/\s+/).filter(Boolean);
-  const after = timeBoundary(filterDate.value);
-  const matches = records.filter(record => {
-    const origin = recordSources(record);
-    const haystack = [record.name, record.type, ...origin, record.contributor, ...(record.hashtags ?? [])].join(' ').toLocaleLowerCase();
-    return (!filterType.value || record.type === filterType.value)
-      && (!filterSource.value || origin.includes(filterSource.value))
-      && Date.parse(record.createdAt) >= after
-      && keywords.every(keyword => haystack.includes(keyword));
-  });
-  for (const control of [filterType, filterSource, filterDate]) control.classList.toggle('has-value', Boolean(control.value));
-  $('#library-title').textContent = filterTitle(keywords.length > 0);
-  $('#count').textContent = matches.length + ' 个角色';
-  $('#cards').replaceChildren(...matches.map(card));
+  const content = $('#library-content');
   const status = $('#library-status');
-  status.hidden = !loadError && matches.length > 0;
-  status.textContent = loadError ? '暂时无法读取团队素材，刷新页面可重试。'
-    : pending ? '正在读取角色…' : '没有符合条件的角色，试试调整筛选或关键词。';
+  status.hidden = !pending && !loadError;
+  status.textContent = loadError ? '暂时无法读取团队素材，刷新页面可重试。' : '正在读取角色…';
+
+  if (!home || keywords.length) {
+    const matches = records.filter(record => {
+      if (category && record.type !== category) return false;
+      const haystack = [record.name, record.type, ...recordSources(record), record.contributor, ...(record.hashtags ?? [])].join(' ').toLocaleLowerCase();
+      return keywords.every(keyword => haystack.includes(keyword));
+    });
+    const title = category ?? (keywords.length ? '搜索结果' : '全部角色');
+    content.replaceChildren(shelf(title, matches, { count: matches.length }));
+    return;
+  }
+
+  const featured = featuredIds.map(id => records.find(record => record.id === id)).filter(Boolean);
+  const sections = [shelf('当期热门', featured, { preview: true })];
+  for (const [key, title] of categories) {
+    const entries = records.filter(record => record.type === title).slice(0, 5);
+    sections.push(shelf(title, entries, { preview: true, moreUrl: '?type=' + key }));
+  }
+  const all = element('a', 'view-all', '查看所有 ' + records.length + ' 个角色');
+  all.href = '?view=all';
+  all.append(icon('right'));
+  content.replaceChildren(...sections, all);
 }
+
 render();
-// Display existing records under the new categories without rewriting stored data.
+
 const legacyTypes = new Map([
-  ['宠物', '宠物IP'], ['meme', '抽象IP'], ['IP角色', '官方IP'], ['虚拟人', '抽象IP'], ['其他', '抽象IP'],
+  ['宠物', '宠物IP'], ['meme', '抽象IP'], ['IP角色', '官方IP'], ['虚拟人', '抽象IP'],
+  ['其他', '抽象IP'], ['真人网红', '真人IP'],
 ]);
 
 async function refresh() {
@@ -196,7 +217,7 @@ function openGallery(record) {
   activePhoto = record.cover;
   $('#gallery-title').textContent = record.name;
   setCopyrightChip($('#gallery-copyright'), record);
-  $('#gallery-meta').textContent = [record.type, ...recordSources(record)].join(' · ');
+  $('#gallery-meta').textContent = record.type;
   $('#gallery-contributor').textContent = contributorText(record);
   $('#gallery-date').textContent = entryDate(record);
   const origin = record.origin?.trim() ?? '';
