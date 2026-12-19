@@ -53,10 +53,6 @@ const categories = new Map([
   ['real', '真人IP'],
 ]);
 const featuredIds = ['suica', 'maodie', 'chouju', 'naiwa', 'thanos'];
-const extendedCardCovers = new Map([
-  ['glorp', '/characters/glorp/card-cover.png'],
-  ['delta-cat', '/characters/delta-cat/card-cover.png'],
-]);
 const softEdgeIds = new Set(['glorp', 'meimei', 'delta-cat', 'horse']);
 const route = new URLSearchParams(location.search);
 const category = categories.get(route.get('type'));
@@ -98,9 +94,8 @@ function setCopyrightChip(chip, record) {
 function card(record) {
   const container = element('article', 'card');
   const cover = element('div', 'cover');
-  const extendedCover = extendedCardCovers.get(record.id);
-  const coverImage = image(extendedCover ?? record.images[record.cover], record.name + '首图');
-  if (extendedCover) cover.classList.add('cover-extended');
+  const coverImage = image(record.cardCover ?? record.images[record.cover], record.name + '首图');
+  if (record.id === 'glorp' || record.id === 'delta-cat') cover.classList.add('cover-extended');
   coverImage.loading = 'lazy';
   if (softEdgeIds.has(record.id)) cover.classList.add('cover-soft-edge');
   cover.append(coverImage);

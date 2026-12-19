@@ -1,6 +1,7 @@
 [
   {
     "id": "uncle-jimbo",
+    "cardCover": "/card-covers/uncle-jimbo.png",
     "name": "Uncle Jimbo",
     "type": "抽象IP",
     "source": [
@@ -33,6 +34,7 @@
   },
   {
     "id": "sumikko-gurashi",
+    "cardCover": "/card-covers/sumikko-gurashi.png",
     "name": "角落生物",
     "type": "官方IP",
     "source": [],
@@ -71,6 +73,7 @@
   },
   {
     "id": "anpanman",
+    "cardCover": "/card-covers/anpanman.png",
     "name": "面包超人",
     "type": "官方IP",
     "source": [],
@@ -98,6 +101,7 @@
   },
   {
     "id": "mofusand",
+    "cardCover": "/card-covers/mofusand.png",
     "name": "鲨鱼猫 Mofusand",
     "type": "官方IP",
     "source": [],
@@ -129,6 +133,7 @@
   },
   {
     "id": "my-melody",
+    "cardCover": "/card-covers/my-melody.png",
     "name": "美乐蒂",
     "type": "官方IP",
     "source": [],
@@ -163,6 +168,7 @@
   },
   {
     "id": "pompompurin",
+    "cardCover": "/card-covers/pompompurin.png",
     "name": "布丁狗",
     "type": "官方IP",
     "source": [],
@@ -197,6 +203,7 @@
   },
   {
     "id": "kuromi",
+    "cardCover": "/card-covers/kuromi.png",
     "name": "酷洛米",
     "type": "官方IP",
     "source": [],
@@ -233,6 +240,7 @@
   },
   {
     "id": "cinnamoroll",
+    "cardCover": "/card-covers/cinnamoroll.png",
     "name": "大耳狗",
     "type": "官方IP",
     "source": [],
@@ -267,6 +275,7 @@
   },
   {
     "id": "clapping-cat",
+    "cardCover": "/card-covers/clapping-cat.png",
     "name": "呲牙黑猫",
     "type": "宠物IP",
     "source": [
@@ -297,6 +306,7 @@
   },
   {
     "id": "knight-kitten",
+    "cardCover": "/card-covers/knight-kitten.png",
     "name": "骑士小猫",
     "type": "宠物IP",
     "source": [],
@@ -327,6 +337,7 @@
   },
   {
     "id": "cj",
+    "cardCover": "/card-covers/cj.png",
     "name": "CJ",
     "type": "官方IP",
     "source": [
@@ -362,6 +373,7 @@
   },
   {
     "id": "pingu",
+    "cardCover": "/card-covers/pingu.png",
     "name": "Pingu",
     "type": "官方IP",
     "source": [
@@ -399,6 +411,7 @@
   },
   {
     "id": "faker-mouse",
+    "cardCover": "/card-covers/faker-mouse.png",
     "name": "大飞鼠",
     "type": "抽象IP",
     "source": [
@@ -431,6 +444,7 @@
   },
   {
     "id": "thanos",
+    "cardCover": "/card-covers/thanos.png",
     "name": "扎啤灭霸",
     "type": "抽象IP",
     "source": [
@@ -469,6 +483,7 @@
   },
   {
     "id": "horse",
+    "cardCover": "/card-covers/horse.png",
     "name": "马",
     "type": "宠物IP",
     "source": [
@@ -503,6 +518,7 @@
   },
   {
     "id": "glorp",
+    "cardCover": "/card-covers/glorp.png",
     "name": "外星小猫 Glorp",
     "type": "宠物IP",
     "source": [
@@ -538,6 +554,7 @@
   },
   {
     "id": "meimei",
+    "cardCover": "/card-covers/meimei.png",
     "name": "雪豹 MeiMei",
     "type": "宠物IP",
     "source": [
@@ -565,6 +582,7 @@
   },
   {
     "id": "myaku-myaku",
+    "cardCover": "/card-covers/myaku-myaku.png",
     "name": "脉脉 MYAKU-MYAKU",
     "type": "官方IP",
     "source": [
@@ -600,6 +618,7 @@
   },
   {
     "id": "suica-penguin",
+    "cardCover": "/card-covers/suica-penguin.png",
     "name": "Suica 企鹅",
     "type": "官方IP",
     "source": [
@@ -642,6 +661,7 @@
   },
   {
     "id": "delta-cat",
+    "cardCover": "/card-covers/delta-cat.png",
     "name": "三角洲鼠鼠",
     "type": "抽象IP",
     "source": [
@@ -682,6 +702,7 @@
   },
   {
     "id": "usagi",
+    "cardCover": "/card-covers/usagi.png",
     "name": "乌萨奇",
     "type": "官方IP",
     "source": [
@@ -720,6 +741,7 @@
   },
   {
     "id": "hachiware",
+    "cardCover": "/card-covers/hachiware.png",
     "name": "小八",
     "type": "官方IP",
     "source": [
@@ -766,6 +788,7 @@
   },
   {
     "id": "chiikawa",
+    "cardCover": "/card-covers/chiikawa.png",
     "name": "吉伊",
     "type": "官方IP",
     "source": [
@@ -810,6 +833,7 @@
   },
   {
     "id": "naiwa",
+    "cardCover": "/card-covers/naiwa.png",
     "name": "奶蛙",
     "type": "抽象IP",
     "source": [
@@ -849,6 +873,7 @@
   },
   {
     "id": "chouju",
+    "cardCover": "/card-covers/chouju.png",
     "name": "丑橘",
     "type": "宠物IP",
     "source": [
@@ -880,6 +905,7 @@
   },
   {
     "id": "maodie",
+    "cardCover": "/card-covers/maodie.png",
     "name": "耄耋",
     "type": "宠物IP",
     "source": [
