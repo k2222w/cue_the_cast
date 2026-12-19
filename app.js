@@ -91,11 +91,16 @@ function setCopyrightChip(chip, record) {
   chip.textContent = chip.hidden ? '' : (record.hasCopyright ? '有版权' : '无版权');
 }
 
-function card(record) {
+function card(record, { preview }) {
   const container = element('article', 'card');
   const cover = element('div', 'cover');
   const coverImage = image(record.cardCover ?? record.images[record.cover], record.name + '首图');
   if (record.id === 'glorp' || record.id === 'delta-cat') cover.classList.add('cover-extended');
+  coverImage.addEventListener('load', () => {
+    if (coverImage.naturalWidth > coverImage.naturalHeight * 1.3) {
+      cover.classList.add('cover-wide');
+    }
+  }, { once: true });
   coverImage.loading = 'lazy';
   if (softEdgeIds.has(record.id)) cover.classList.add('cover-soft-edge');
   cover.append(coverImage);
@@ -103,8 +108,6 @@ function card(record) {
   const details = element('div', 'card-details');
   const tags = element('div', 'tags');
   tags.append(element('span', 'tag', record.type));
-  const contributor = element('p', 'card-contributor', contributorText(record));
-  const date = element('p', 'card-date', entryDate(record));
   const hashtags = element('div', 'hashtags');
   showHashtags(hashtags, record.hashtags);
 
@@ -118,7 +121,14 @@ function card(record) {
   const openCard = button('card-open', '打开 ' + record.name + ' 的图库，共 ' + record.images.length + ' 张');
   openCard.setAttribute('aria-haspopup', 'dialog');
   openCard.addEventListener('click', () => openGallery(record));
-  details.append(element('h3', '', record.name), tags, hashtags, contributor, date, bottom);
+  details.append(element('h3', '', record.name), tags, hashtags);
+  if (!preview) {
+    details.append(
+      element('p', 'card-contributor', contributorText(record)),
+      element('p', 'card-date', entryDate(record)),
+    );
+  }
+  details.append(bottom);
   container.append(cover, details, openCard);
   return container;
 }
@@ -139,7 +149,7 @@ function shelf(title, items, { preview = false, featured = false, moreUrl, count
   section.append(heading);
   if (items.length) {
     const cards = element('div', preview ? 'cards shelf-cards' : 'cards');
-    cards.append(...items.map(card));
+    cards.append(...items.map(record => card(record, { preview })));
     section.append(cards);
   } else if (!pending && !loadError) {
     section.append(element('p', 'section-empty', preview || !search.value.trim() ? '暂无角色' : '没有匹配的角色'));

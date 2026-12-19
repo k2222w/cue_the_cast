@@ -134,7 +134,22 @@ h1,h2,p { margin:0; }
 .section-heading { display:flex; align-items:center; gap:12px; margin:0 1px 14px; }
 h2 { font-weight:700; letter-spacing:-.038em; font-size:1.375rem; line-height:1.3; }
 .section-heading h2 { margin:0; }
-.featured-section h2 { font-size:clamp(1.75rem,3vw,2.125rem); }
+.featured-section {
+  position:relative;
+  isolation:isolate;
+  padding-block:18px 16px;
+}
+.featured-section::before {
+  content:"";
+  position:absolute;
+  inset:0 -12px;
+  z-index:-1;
+  border:1px solid rgb(124 169 192 / .18);
+  border-radius:34px;
+  background:linear-gradient(155deg, #e7f3fa, #f3f8fb 70%);
+}
+.featured-section .section-heading { margin-bottom:16px; }
+.featured-section h2 { font-size:clamp(1.875rem,3.4vw,2.5rem); }
 .section-count { font-size:.875rem; color:var(--muted); }
 .section-more,.back-link,.view-all {
   display:inline-flex;
@@ -176,7 +191,6 @@ h2 { font-weight:700; letter-spacing:-.038em; font-size:1.375rem; line-height:1.
 .view-all:focus-visible { outline-color:#555; }
 .section-empty { margin:0; padding:22px 15px; border-radius:16px; background:var(--glass-surface); color:var(--muted); font-size:.875rem; }
 .cards { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:16px; }
-/* Frame 34 inspired the card’s low frost and broad, soft shadow. */
 .card {
   position:relative;
   display:flex;
@@ -187,7 +201,7 @@ h2 { font-weight:700; letter-spacing:-.038em; font-size:1.375rem; line-height:1.
   background:var(--glass-surface);
   -webkit-backdrop-filter:blur(6px) saturate(1.04);
   backdrop-filter:blur(6px) saturate(1.04);
-  box-shadow:0 4px 80px rgb(0 0 0 / .10);
+  box-shadow:0 3px 15px rgb(23 40 51 / .065);
   transition:box-shadow .2s;
 }
 .card::after {
@@ -201,11 +215,12 @@ h2 { font-weight:700; letter-spacing:-.038em; font-size:1.375rem; line-height:1.
     inset 5px -6px 13px rgb(255 255 255 / .43),
     inset -3px 5px 12px rgb(34 52 66 / .035);
 }
-.card:hover,.card:focus-within { box-shadow:0 6px 82px rgb(0 0 0 / .14); }
+.card:hover,.card:focus-within { box-shadow:0 5px 20px rgb(23 40 51 / .11); }
 .card-open { position:absolute; inset:0; width:100%; border:0; padding:0; border-radius:inherit; background:transparent; }
 .card-open:focus-visible { outline-offset:-4px; }
 .cover { width:100%; height:var(--cover-height); flex:none; overflow:hidden; padding:14px 10px; }
 .cover img { width:100%; height:100%; display:block; object-fit:contain; object-position:center bottom; }
+.cover-wide img { object-position:center 66%; }
 .cover-soft-edge img {
   mask-image:radial-gradient(ellipse 100% 94% at 50% 0%,
     #000 67%, rgb(0 0 0 / .91) 74%, rgb(0 0 0 / .5) 85%,
@@ -218,6 +233,7 @@ h2 { font-weight:700; letter-spacing:-.038em; font-size:1.375rem; line-height:1.
 }
 .card-details { display:flex; flex:1; flex-direction:column; padding:13px 12px 11px; }
 .card-details h3 { font-size:1rem; margin:0 0 9px; letter-spacing:-.032em; overflow-wrap:anywhere; }
+.shelf-cards .card-details h3 { font-size:1.125rem; }
 .tags { display:flex; flex-wrap:wrap; gap:7px; }
 .tag,.copyright-chip { border-radius:999px; padding:3px 9px; font-size:.8125rem; line-height:1.35; }
 .tag { font-weight:600; color:#20526b; background:#e3f3fb; }
@@ -325,14 +341,14 @@ body:has(dialog[open]) { overflow:hidden; }
     padding:5px 4px 14px;
     margin:-5px -4px -14px;
   }
-  .shelf-cards .card { box-shadow:0 3px 10px rgb(0 0 0 / .10); }
 }
 @media (max-width:860px) {
   .shell { width:calc(100% - 48px); }
-  .cards { grid-template-columns:repeat(3,minmax(0,1fr)); }
+  .cards:not(.shelf-cards) { grid-template-columns:repeat(3,minmax(0,1fr)); }
 }
 @media (max-width:660px) {
-  .cards { grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; }
+  .cards { gap:12px; }
+  .cards:not(.shelf-cards) { grid-template-columns:repeat(2,minmax(0,1fr)); }
   .intro { min-height:245px; }
   .toolbar { top:8px; margin-top:16px; }
 }
@@ -347,9 +363,10 @@ body:has(dialog[open]) { overflow:hidden; }
   .gallery-strip { flex-basis:100%; }
   .gallery-download { margin-left:auto; }
   .library-section { margin-top:26px; }
+  .featured-section::before { inset-inline:-8px; border-radius:26px; }
 }
 @media (max-width:340px) {
-  .cards { grid-template-columns:1fr; }
+  .cards:not(.shelf-cards) { grid-template-columns:1fr; }
 }
 @media (prefers-reduced-motion:reduce) {
   *,*::before,*::after { animation:none !important; transition:none !important; }
