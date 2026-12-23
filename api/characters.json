@@ -162,6 +162,7 @@
   },
   {
     "id": "pikachu",
+    "cardCover": "/card-covers/pikachu.png",
     "name": "皮卡丘 Pikachu",
     "type": "官方IP",
     "source": [],
