@@ -1,5 +1,562 @@
 [
   {
+    "id": "lipu-friends",
+    "cardCover": "/card-covers/lipu-friends.png",
+    "name": "暹罗厘普",
+    "type": "官方IP",
+    "source": [],
+    "contributor": "@Yi Ding",
+    "createdAt": "2026-12-23T22:33:01.569Z",
+    "cover": 0,
+    "hashtags": [
+      "#暹罗厘普",
+      "#张田中",
+      "#lipufriends",
+      "#厘普",
+      "#秀珍"
+    ],
+    "imageNames": [
+      "暹罗厘普.png",
+      "🐶 暹罗厘普 ｜每天分享一个文创品牌_2_考拉是大王_来自小红书网页版.jpg",
+      "快把这只可爱的兔子存进你的相册吧_1_兔子秀珍_来自小红书网页版.jpg",
+      "高智感宿舍头像来袭！啊！我吗？_1_werwer机_来自小红书网页版.jpg",
+      "和好朋友合照belike｜表情包_6_奶油桃子🍑_来自小红书网页版.jpg",
+      "和好朋友合照belike｜表情包_7_奶油桃子🍑_来自小红书网页版.jpg",
+      "和好朋友合照belike｜表情包_9_奶油桃子🍑_来自小红书网页版.jpg",
+      "张田中表情包part1 来喽～_10_IP牛马小BY_来自小红书网页版.jpg"
+    ],
+    "images": [
+      "/characters/lipu-friends/cover.png",
+      "/characters/lipu-friends/image-02.jpg",
+      "/characters/lipu-friends/image-03.jpg",
+      "/characters/lipu-friends/image-04.jpg",
+      "/characters/lipu-friends/image-05.jpg",
+      "/characters/lipu-friends/image-06.jpg",
+      "/characters/lipu-friends/image-07.jpg",
+      "/characters/lipu-friends/image-08.jpg"
+    ],
+    "hasCopyright": true,
+    "origin": "于2022年9月由中国同名插画创作者在社交平台推出的原创表情包IP，由暹罗猫、比格犬、兔子、鹈鹕和胡萝卜组成的“四荤一素”家族走红"
+  },
+  {
+    "id": "william-tell-penguin",
+    "cardCover": "/card-covers/william-tell-penguin.png",
+    "name": "威廉泰尔企鹅",
+    "type": "抽象IP",
+    "source": [
+      "其他"
+    ],
+    "contributor": "@Yi Ding",
+    "createdAt": "2026-12-23T22:14:49.727Z",
+    "cover": 0,
+    "hashtags": [
+      "#高雅人士企鹅",
+      "#威廉泰尔企鹅"
+    ],
+    "imageNames": [
+      "威廉泰尔企鹅.png",
+      "三维威廉泰尔企鹅无字可p素材_9_春桃姬_来自小红书网页版.jpg",
+      "无字版自取_3_Angel_来自小红书网页版.jpg",
+      "无字版自取_7_Angel_来自小红书网页版.jpg",
+      "无字版自取_8_Angel_来自小红书网页版.jpg"
+    ],
+    "images": [
+      "/characters/william-tell-penguin/cover.png",
+      "/characters/william-tell-penguin/image-02.jpg",
+      "/characters/william-tell-penguin/image-03.jpg",
+      "/characters/william-tell-penguin/image-04.jpg",
+      "/characters/william-tell-penguin/image-05.jpg"
+    ],
+    "hasCopyright": true,
+    "origin": "源自国外素材网站Shutterstock的一组3D企鹅形象，由设计师3Dalia于2014年创作并上传"
+  },
+  {
+    "id": "nugasa-family",
+    "cardCover": "/card-covers/nugasa-family.png",
+    "name": "Nugasa Family",
+    "type": "抽象IP",
+    "source": [
+      "其他"
+    ],
+    "contributor": "@Yi Ding",
+    "createdAt": "2026-12-23T22:05:18.030Z",
+    "cover": 0,
+    "hashtags": [
+      "#复古猫",
+      "#nugasa",
+      "#小灰猫"
+    ],
+    "imageNames": [
+      "Nugasa Family.png",
+      "char_01_01.png",
+      "char_01_02.png",
+      "char_01_04.png",
+      "char_01_05.png",
+      "char_01_07.png",
+      "char_03_02.png",
+      "char_03_03.png",
+      "nugasa6.png",
+      "nugasa11.png",
+      "nugasa12.png",
+      "char_03_04.png",
+      "char_03_05.png",
+      "char_03_07.png",
+      "char_04_01.png",
+      "nugasa2.png"
+    ],
+    "images": [
+      "/characters/nugasa-family/cover.png",
+      "/characters/nugasa-family/image-02.png",
+      "/characters/nugasa-family/image-03.png",
+      "/characters/nugasa-family/image-04.png",
+      "/characters/nugasa-family/image-05.png",
+      "/characters/nugasa-family/image-06.png",
+      "/characters/nugasa-family/image-07.png",
+      "/characters/nugasa-family/image-08.png",
+      "/characters/nugasa-family/image-09.png",
+      "/characters/nugasa-family/image-10.png",
+      "/characters/nugasa-family/image-11.png",
+      "/characters/nugasa-family/image-12.png",
+      "/characters/nugasa-family/image-13.png",
+      "/characters/nugasa-family/image-14.png",
+      "/characters/nugasa-family/image-15.png",
+      "/characters/nugasa-family/image-16.png"
+    ],
+    "hasCopyright": true,
+    "origin": "由韩国同名插画创作者推出的原创表情包IP，以小灰猫、复古猫、墨镜猫等角色为代表，通过KakaoTalk表情包走红"
+  },
+  {
+    "id": "banana-cat",
+    "cardCover": "/card-covers/banana-cat.png",
+    "name": "香蕉猫",
+    "type": "宠物IP",
+    "source": [
+      "TikTok",
+      "其他"
+    ],
+    "contributor": "@Yi Ding",
+    "createdAt": "2026-12-23T21:52:53.120Z",
+    "cover": 0,
+    "hashtags": [
+      "#香蕉猫",
+      "#bananacat"
+    ],
+    "imageNames": [
+      "香蕉猫.png",
+      "_1_荡秋千_来自小红书网页版.jpg",
+      "香蕉猫就知道哭_1_显微镜3js_来自小红书网页版.jpg",
+      "香蕉猫就知道哭_9_显微镜3js_来自小红书网页版.jpg",
+      "小猫头像一则_1_月下寄情书_来自小红书网页版.jpg",
+      "香蕉猫：你说的对，但我懒得理你_1_寒烬_来自小红书网页版.jpg"
+    ],
+    "images": [
+      "/characters/banana-cat/cover.png",
+      "/characters/banana-cat/image-02.jpg",
+      "/characters/banana-cat/image-03.jpg",
+      "/characters/banana-cat/image-04.jpg",
+      "/characters/banana-cat/image-05.jpg",
+      "/characters/banana-cat/image-06.jpg"
+    ],
+    "hasCopyright": false,
+    "origin": "可追溯至2021年3月3日 Facebook 用户 Sin Achilles 发布的香蕉服猫咪合成图，2023年3月17日由 TikTok 创作者 @happyhappiihappy 的 Happy Happy Happy Cat 系列视频带火"
+  },
+  {
+    "id": "pikachu",
+    "name": "皮卡丘 Pikachu",
+    "type": "官方IP",
+    "source": [],
+    "contributor": "@康旭婷",
+    "createdAt": "2026-12-23T21:43:39.625Z",
+    "cover": 0,
+    "hashtags": [
+      "#皮卡丘",
+      "#神奇宝贝",
+      "#精灵宝可梦",
+      "#Pokemon"
+    ],
+    "imageNames": [
+      "Feishu Docs - Image (5).png",
+      "0de22b65efe5c19abd0cfea6efda67e5.jpg",
+      "1b009888180df3283622b256a8b34e6b.jpg",
+      "5b595ae5dddc12a942944a977a12659f.jpg",
+      "556bb9e4891bff11a2f562829035ddf8.jpg"
+    ],
+    "images": [
+      "/characters/pikachu/cover.png",
+      "/characters/pikachu/image-02.jpg",
+      "/characters/pikachu/image-03.jpg",
+      "/characters/pikachu/image-04.jpg",
+      "/characters/pikachu/image-05.jpg"
+    ],
+    "hasCopyright": true,
+    "origin": "日本《宝可梦》（Pokémon）系列的原创角色，最早登场于1996年由Game Freak开发、任天堂发行的游戏《宝可梦 红／绿》"
+  },
+  {
+    "id": "miku",
+    "cardCover": "/card-covers/miku.png",
+    "name": "Miku",
+    "type": "官方IP",
+    "source": [],
+    "contributor": "@龙乐天",
+    "createdAt": "2026-12-23T21:33:46.788Z",
+    "cover": 0,
+    "hashtags": [
+      "#miku",
+      "#初音未来"
+    ],
+    "imageNames": [
+      "ch_img_miku.png",
+      "ch_img_kaitov3.png",
+      "ch_img_len.png",
+      "ch_img_luka.png",
+      "ch_img_meikov3.png",
+      "ch_img_rin.png"
+    ],
+    "images": [
+      "/characters/miku/cover.png",
+      "/characters/miku/image-02.png",
+      "/characters/miku/image-03.png",
+      "/characters/miku/image-04.png",
+      "/characters/miku/image-05.png",
+      "/characters/miku/image-06.png"
+    ],
+    "hasCopyright": true,
+    "origin": "由日本 Crypton Future Media 开发的歌声合成软件及其拟人化虚拟歌手形象，后通过音乐创作与二次创作发展为跨媒介 IP"
+  },
+  {
+    "id": "irasutoya",
+    "cardCover": "/card-covers/irasutoya.png",
+    "name": "irasutoya",
+    "type": "官方IP",
+    "source": [],
+    "contributor": "@龙乐天",
+    "createdAt": "2026-12-23T21:30:52.603Z",
+    "cover": 0,
+    "hashtags": [
+      "#irasutoya",
+      "#社畜小人",
+      "#插画小人"
+    ],
+    "imageNames": [
+      "irasutoya.png",
+      "biyou_mayuge_cut_man.png",
+      "biyou_pack_doro.png",
+      "ha_deppa_man.png",
+      "kutsuhimo_musubu_woman.png",
+      "mask_tedukuri_woman.png",
+      "nuigurumi_tedukuri.png",
+      "pose_hoppe_heart_schoolgirl.png"
+    ],
+    "images": [
+      "/characters/irasutoya/cover.png",
+      "/characters/irasutoya/image-02.png",
+      "/characters/irasutoya/image-03.png",
+      "/characters/irasutoya/image-04.png",
+      "/characters/irasutoya/image-05.png",
+      "/characters/irasutoya/image-06.png",
+      "/characters/irasutoya/image-07.png",
+      "/characters/irasutoya/image-08.png"
+    ],
+    "hasCopyright": true,
+    "origin": "源自日本插画师「みふねたかし」（Mifune Takashi）创办并运营的插画素材网站。网站于 2012 年开始运营"
+  },
+  {
+    "id": "mojjilong",
+    "cardCover": "/card-covers/mojjilong.png",
+    "name": "Mojjilong",
+    "type": "抽象IP",
+    "source": [
+      "Instagram"
+    ],
+    "contributor": "@龙乐天",
+    "createdAt": "2026-12-23T21:26:41.101Z",
+    "cover": 0,
+    "hashtags": [
+      "#mojjilong",
+      "#麻薯君"
+    ],
+    "imageNames": [
+      "Mojjilong.png",
+      "分享_1_moon_来自小红书网页版.jpg",
+      "分享_2_moon_来自小红书网页版.jpg",
+      "分享_3_moon_来自小红书网页版.jpg",
+      "分享_4_moon_来自小红书网页版.jpg",
+      "分享_5_moon_来自小红书网页版.jpg",
+      "分享_6_moon_来自小红书网页版.jpg",
+      "分享_7_moon_来自小红书网页版.jpg",
+      "分享_8_moon_来自小红书网页版.jpg",
+      "分享_12_moon_来自小红书网页版.jpg",
+      "分享_16_moon_来自小红书网页版.jpg",
+      "分享_17_moon_来自小红书网页版.jpg",
+      "分享_18_moon_来自小红书网页版.jpg",
+      "这个月的心态_1_퓨므퓨_来自小红书网页版.jpg",
+      "这个月的心态_3_퓨므퓨_来自小红书网页版.jpg"
+    ],
+    "images": [
+      "/characters/mojjilong/cover.png",
+      "/characters/mojjilong/image-02.jpg",
+      "/characters/mojjilong/image-03.jpg",
+      "/characters/mojjilong/image-04.jpg",
+      "/characters/mojjilong/image-05.jpg",
+      "/characters/mojjilong/image-06.jpg",
+      "/characters/mojjilong/image-07.jpg",
+      "/characters/mojjilong/image-08.jpg",
+      "/characters/mojjilong/image-09.jpg",
+      "/characters/mojjilong/image-10.jpg",
+      "/characters/mojjilong/image-11.jpg",
+      "/characters/mojjilong/image-12.jpg",
+      "/characters/mojjilong/image-13.jpg",
+      "/characters/mojjilong/image-14.jpg",
+      "/characters/mojjilong/image-15.jpg"
+    ],
+    "hasCopyright": true,
+    "origin": "来源于 ins 账号 Pumupuz（퓨므퓨）：韩语创作者账号旗下的白色小人插画／表情图系列"
+  },
+  {
+    "id": "tuktakpotato",
+    "cardCover": "/card-covers/tuktakpotato.png",
+    "name": "tuktakpotato",
+    "type": "抽象IP",
+    "source": [
+      "Instagram"
+    ],
+    "contributor": "@龙乐天",
+    "createdAt": "2026-12-23T21:20:43.292Z",
+    "cover": 0,
+    "hashtags": [
+      "#tuktakpotato",
+      "#嘟哒土豆"
+    ],
+    "imageNames": [
+      "tuktakpotato.png",
+      "ins上很火的土豆子_1_十三月雪夜_来自小红书网页版.jpg",
+      "ins上很火的土豆子_2_十三月雪夜_来自小红书网页版.jpg",
+      "ins上很火的土豆子_3_十三月雪夜_来自小红书网页版.jpg",
+      "ins上很火的土豆子_4_十三月雪夜_来自小红书网页版.jpg",
+      "ins上很火的土豆子_6_十三月雪夜_来自小红书网页版.jpg",
+      "ins上很火的土豆子_7_十三月雪夜_来自小红书网页版.jpg",
+      "ins上很火的土豆子_8_十三月雪夜_来自小红书网页版.jpg",
+      "ins上很火的土豆子_9_十三月雪夜_来自小红书网页版.jpg"
+    ],
+    "images": [
+      "/characters/tuktakpotato/cover.png",
+      "/characters/tuktakpotato/image-02.jpg",
+      "/characters/tuktakpotato/image-03.jpg",
+      "/characters/tuktakpotato/image-04.jpg",
+      "/characters/tuktakpotato/image-05.jpg",
+      "/characters/tuktakpotato/image-06.jpg",
+      "/characters/tuktakpotato/image-07.jpg",
+      "/characters/tuktakpotato/image-08.jpg",
+      "/characters/tuktakpotato/image-09.jpg"
+    ],
+    "hasCopyright": true,
+    "origin": "来自 ins 账号 @tuktakpotato 创作的形象"
+  },
+  {
+    "id": "hell-o",
+    "cardCover": "/card-covers/hell-o.png",
+    "name": "死ねにちは",
+    "type": "抽象IP",
+    "source": [],
+    "contributor": "@龙乐天",
+    "createdAt": "2026-12-23T21:17:54.529Z",
+    "cover": 0,
+    "hashtags": [
+      "#hell-o",
+      "#死ねにちは"
+    ],
+    "imageNames": [
+      "死ねにちは.png",
+      "HX4P8jga0AElVa4.webp",
+      "HYDMacsbAAARzJ7.webp",
+      "HYM7R-NawAA3IG7.webp",
+      "HYNkSK_bEAAPMMu.webp",
+      "死ねにちは_1_kk_来自小红书网页版 (1).jpg",
+      "死ねにちは_1_kk_来自小红书网页版.jpg",
+      "死ねにちは_4_kk_来自小红书网页版.jpg"
+    ],
+    "images": [
+      "/characters/hell-o/cover.png",
+      "/characters/hell-o/image-02.webp",
+      "/characters/hell-o/image-03.webp",
+      "/characters/hell-o/image-04.webp",
+      "/characters/hell-o/image-05.webp",
+      "/characters/hell-o/image-06.jpg",
+      "/characters/hell-o/image-07.jpg",
+      "/characters/hell-o/image-08.jpg"
+    ],
+    "hasCopyright": false,
+    "origin": "传播来源指向日本 X 社区，尚无人确认自己是这套梗图的创作者"
+  },
+  {
+    "id": "chiikawa",
+    "cardCover": "/card-covers/chiikawa-group.png",
+    "name": "Chiikawa 吉伊卡哇",
+    "type": "官方IP",
+    "source": [],
+    "contributor": "@Yi Ding",
+    "createdAt": "2026-12-23T21:04:04.479Z",
+    "cover": 0,
+    "hashtags": [
+      "#chiikawa",
+      "#吉伊卡哇",
+      "#小八",
+      "#乌萨奇"
+    ],
+    "imageNames": [
+      "Chiikawa 吉伊卡哇.png",
+      "吉伊-吉伊-透明首图.png",
+      "吉伊-吉伊太萌了__2.jpg",
+      "吉伊-吉伊太萌了__3.jpg",
+      "吉伊-吉伊太萌了__5.jpg",
+      "吉伊-吉伊太萌了__6.jpg",
+      "吉伊-_吉伊_话题___1.jpg",
+      "吉伊-_吉伊_话题___5.jpg",
+      "吉伊-_吉伊_话题___7.jpg",
+      "吉伊-吉伊太萌了__7.jpg",
+      "吉伊-吉伊太萌了__10.jpg",
+      "吉伊-吉伊太萌了__11.jpg",
+      "小八-小八-透明首图.png",
+      "小八-小八头像__.__________.___2.jpg",
+      "小八-小八头像__.__________.___3.jpg",
+      "小八-小八头像__.__________.___4.jpg",
+      "小八-小八头像__.__________.___5.jpg",
+      "小八-小八头像__.__________.___6.jpg",
+      "小八-小八头像__.__________.___7.jpg",
+      "小八-小八宝宝_1.jpg",
+      "小八-小八宝宝_3.jpg",
+      "小八-小八宝宝_5.jpg",
+      "小八-小八宝宝_6.jpg",
+      "小八-小八宝宝_8.jpg",
+      "乌萨奇-乌萨奇-透明首图.png",
+      "乌萨奇-Chiikawa乌萨奇头像_4.jpg",
+      "乌萨奇-Chiikawa乌萨奇头像_3.jpg",
+      "乌萨奇-Chiikawa乌萨奇头像_2.jpg",
+      "乌萨奇-Chiikawa乌萨奇头像_6.jpg",
+      "乌萨奇-Chiikawa乌萨奇头像_5.jpg",
+      "乌萨奇-Chiikawa乌萨奇头像_7.jpg",
+      "乌萨奇-Chiikawa乌萨奇头像_9.jpg"
+    ],
+    "images": [
+      "/characters/chiikawa/group-cover.png",
+      "/characters/chiikawa/cover.png",
+      "/characters/chiikawa/image-02.jpg",
+      "/characters/chiikawa/image-03.jpg",
+      "/characters/chiikawa/image-04.jpg",
+      "/characters/chiikawa/image-05.jpg",
+      "/characters/chiikawa/image-06.jpg",
+      "/characters/chiikawa/image-07.jpg",
+      "/characters/chiikawa/image-08.jpg",
+      "/characters/chiikawa/image-09.jpg",
+      "/characters/chiikawa/image-10.jpg",
+      "/characters/chiikawa/image-11.jpg",
+      "/characters/hachiware/cover.png",
+      "/characters/hachiware/image-02.jpg",
+      "/characters/hachiware/image-03.jpg",
+      "/characters/hachiware/image-04.jpg",
+      "/characters/hachiware/image-05.jpg",
+      "/characters/hachiware/image-06.jpg",
+      "/characters/hachiware/image-07.jpg",
+      "/characters/hachiware/image-08.jpg",
+      "/characters/hachiware/image-09.jpg",
+      "/characters/hachiware/image-10.jpg",
+      "/characters/hachiware/image-11.jpg",
+      "/characters/hachiware/image-12.jpg",
+      "/characters/usagi/cover.png",
+      "/characters/usagi/image-02.jpg",
+      "/characters/usagi/image-03.jpg",
+      "/characters/usagi/image-04.jpg",
+      "/characters/usagi/image-05.jpg",
+      "/characters/usagi/image-06.jpg",
+      "/characters/usagi/image-07.jpg",
+      "/characters/usagi/image-08.jpg"
+    ],
+    "hasCopyright": true,
+    "origin": "由日本漫画家 Nagano（ナガノ）创作、于2020年开始在Twitter（现X）连载的网络漫画及其衍生角色IP"
+  },
+  {
+    "id": "sanrio",
+    "cardCover": "/card-covers/sanrio.png",
+    "name": "三丽鸥",
+    "type": "官方IP",
+    "source": [],
+    "contributor": "@康旭婷",
+    "createdAt": "2026-12-23T20:58:14.609Z",
+    "cover": 0,
+    "hashtags": [
+      "#三丽鸥",
+      "#hellokitty",
+      "#sanrio",
+      "#kuromi"
+    ],
+    "imageNames": [
+      "三丽鸥.png",
+      "大耳狗-大耳狗.png",
+      "大耳狗-01.jpg",
+      "大耳狗-02.jpg",
+      "大耳狗-03.jpg",
+      "大耳狗-04.jpg",
+      "大耳狗-05.jpg",
+      "大耳狗-06.jpg",
+      "酷洛米-酷洛米.png",
+      "酷洛米-01.jpg",
+      "酷洛米-02.jpg",
+      "酷洛米-03.jpg",
+      "酷洛米-04.jpg",
+      "酷洛米-05.jpg",
+      "酷洛米-06.jpg",
+      "酷洛米-07.jpg",
+      "布丁狗-布丁狗.png",
+      "布丁狗-01.jpg",
+      "布丁狗-02.jpg",
+      "布丁狗-03.jpg",
+      "布丁狗-04.jpg",
+      "布丁狗-05.jpg",
+      "布丁狗-06.jpg",
+      "美乐蒂-美乐蒂.png",
+      "美乐蒂-01.jpg",
+      "美乐蒂-02.jpg",
+      "美乐蒂-03.jpg",
+      "美乐蒂-05.jpg",
+      "美乐蒂-06.jpg",
+      "美乐蒂-07.jpg"
+    ],
+    "images": [
+      "/characters/sanrio/cover.png",
+      "/characters/cinnamoroll/cover.png",
+      "/characters/cinnamoroll/image-02.jpg",
+      "/characters/cinnamoroll/image-03.jpg",
+      "/characters/cinnamoroll/image-04.jpg",
+      "/characters/cinnamoroll/image-05.jpg",
+      "/characters/cinnamoroll/image-06.jpg",
+      "/characters/cinnamoroll/image-07.jpg",
+      "/characters/kuromi/cover.png",
+      "/characters/kuromi/image-02.jpg",
+      "/characters/kuromi/image-03.jpg",
+      "/characters/kuromi/image-04.jpg",
+      "/characters/kuromi/image-05.jpg",
+      "/characters/kuromi/image-06.jpg",
+      "/characters/kuromi/image-07.jpg",
+      "/characters/kuromi/image-08.jpg",
+      "/characters/pompompurin/cover.png",
+      "/characters/pompompurin/image-02.jpg",
+      "/characters/pompompurin/image-03.jpg",
+      "/characters/pompompurin/image-04.jpg",
+      "/characters/pompompurin/image-05.jpg",
+      "/characters/pompompurin/image-06.jpg",
+      "/characters/pompompurin/image-07.jpg",
+      "/characters/my-melody/cover.png",
+      "/characters/my-melody/image-02.jpg",
+      "/characters/my-melody/image-03.jpg",
+      "/characters/my-melody/image-04.jpg",
+      "/characters/my-melody/image-05.jpg",
+      "/characters/my-melody/image-06.jpg",
+      "/characters/my-melody/image-07.jpg"
+    ],
+    "hasCopyright": true,
+    "origin": "源自日本、由辻信太郎于1960年创立的角色IP品牌，旗下拥有Hello Kitty、美乐蒂、库洛米等原创角色。"
+  },
+  {
     "id": "jean-phil",
     "cardCover": "/card-covers/jean-phil.png",
     "name": "Jean Phil",
@@ -213,148 +770,6 @@
     ],
     "hasCopyright": true,
     "origin": "日本插画家 Juno 创作的 Mofusand 角色"
-  },
-  {
-    "id": "my-melody",
-    "cardCover": "/card-covers/my-melody.png",
-    "name": "美乐蒂",
-    "type": "官方IP",
-    "source": [],
-    "contributor": "@康旭婷",
-    "createdAt": "2026-12-18T22:48:04.134Z",
-    "cover": 0,
-    "hashtags": [
-      "#美乐蒂",
-      "#mymelody",
-      "#三丽鸥"
-    ],
-    "imageNames": [
-      "美乐蒂.png",
-      "01.jpg",
-      "02.jpg",
-      "03.jpg",
-      "05.jpg",
-      "06.jpg",
-      "07.jpg"
-    ],
-    "images": [
-      "/characters/my-melody/cover.png",
-      "/characters/my-melody/image-02.jpg",
-      "/characters/my-melody/image-03.jpg",
-      "/characters/my-melody/image-04.jpg",
-      "/characters/my-melody/image-05.jpg",
-      "/characters/my-melody/image-06.jpg",
-      "/characters/my-melody/image-07.jpg"
-    ],
-    "hasCopyright": true,
-    "origin": "日本三丽鸥角色IP"
-  },
-  {
-    "id": "pompompurin",
-    "cardCover": "/card-covers/pompompurin.png",
-    "name": "布丁狗",
-    "type": "官方IP",
-    "source": [],
-    "contributor": "@康旭婷",
-    "createdAt": "2026-12-18T22:45:46.332Z",
-    "cover": 0,
-    "hashtags": [
-      "#布丁狗",
-      "#pompompuri",
-      "#三丽鸥"
-    ],
-    "imageNames": [
-      "布丁狗.png",
-      "01.jpg",
-      "02.jpg",
-      "03.jpg",
-      "04.jpg",
-      "05.jpg",
-      "06.jpg"
-    ],
-    "images": [
-      "/characters/pompompurin/cover.png",
-      "/characters/pompompurin/image-02.jpg",
-      "/characters/pompompurin/image-03.jpg",
-      "/characters/pompompurin/image-04.jpg",
-      "/characters/pompompurin/image-05.jpg",
-      "/characters/pompompurin/image-06.jpg",
-      "/characters/pompompurin/image-07.jpg"
-    ],
-    "hasCopyright": true,
-    "origin": "日本三丽鸥角色IP"
-  },
-  {
-    "id": "kuromi",
-    "cardCover": "/card-covers/kuromi.png",
-    "name": "酷洛米",
-    "type": "官方IP",
-    "source": [],
-    "contributor": "@康旭婷",
-    "createdAt": "2026-12-18T22:44:14.581Z",
-    "cover": 0,
-    "hashtags": [
-      "#酷洛米",
-      "#kuromi",
-      "#三丽鸥"
-    ],
-    "imageNames": [
-      "酷洛米.png",
-      "01.jpg",
-      "02.jpg",
-      "03.jpg",
-      "04.jpg",
-      "05.jpg",
-      "06.jpg",
-      "07.jpg"
-    ],
-    "images": [
-      "/characters/kuromi/cover.png",
-      "/characters/kuromi/image-02.jpg",
-      "/characters/kuromi/image-03.jpg",
-      "/characters/kuromi/image-04.jpg",
-      "/characters/kuromi/image-05.jpg",
-      "/characters/kuromi/image-06.jpg",
-      "/characters/kuromi/image-07.jpg",
-      "/characters/kuromi/image-08.jpg"
-    ],
-    "hasCopyright": true,
-    "origin": "日本三丽鸥角色IP"
-  },
-  {
-    "id": "cinnamoroll",
-    "cardCover": "/card-covers/cinnamoroll.png",
-    "name": "大耳狗",
-    "type": "官方IP",
-    "source": [],
-    "contributor": "@康旭婷",
-    "createdAt": "2026-12-18T22:40:42.643Z",
-    "cover": 0,
-    "hashtags": [
-      "#大耳狗",
-      "#玉桂狗",
-      "#三丽鸥玉桂狗"
-    ],
-    "imageNames": [
-      "大耳狗.png",
-      "01.jpg",
-      "02.jpg",
-      "03.jpg",
-      "04.jpg",
-      "05.jpg",
-      "06.jpg"
-    ],
-    "images": [
-      "/characters/cinnamoroll/cover.png",
-      "/characters/cinnamoroll/image-02.jpg",
-      "/characters/cinnamoroll/image-03.jpg",
-      "/characters/cinnamoroll/image-04.jpg",
-      "/characters/cinnamoroll/image-05.jpg",
-      "/characters/cinnamoroll/image-06.jpg",
-      "/characters/cinnamoroll/image-07.jpg"
-    ],
-    "hasCopyright": true,
-    "origin": "日本三丽鸥角色IP"
   },
   {
     "id": "clapping-cat",
@@ -782,137 +1197,6 @@
     ],
     "hasCopyright": false,
     "origin": "原型是网红橘猫 Swag Cat ，源自 Instagram 账号 @swgcat（已停用），后被玩家二创成鼠鼠形象"
-  },
-  {
-    "id": "usagi",
-    "cardCover": "/card-covers/usagi.png",
-    "name": "乌萨奇",
-    "type": "官方IP",
-    "source": [
-      "影视游"
-    ],
-    "contributor": "@Yi Ding",
-    "createdAt": "2026-12-11T00:13:23.193Z",
-    "cover": 0,
-    "hashtags": [
-      "#chiikawa",
-      "#吉伊卡哇",
-      "#乌萨奇"
-    ],
-    "imageNames": [
-      "乌萨奇-透明首图.png",
-      "Chiikawa乌萨奇头像_4.jpg",
-      "Chiikawa乌萨奇头像_3.jpg",
-      "Chiikawa乌萨奇头像_2.jpg",
-      "Chiikawa乌萨奇头像_6.jpg",
-      "Chiikawa乌萨奇头像_5.jpg",
-      "Chiikawa乌萨奇头像_7.jpg",
-      "Chiikawa乌萨奇头像_9.jpg"
-    ],
-    "images": [
-      "/characters/usagi/cover.png",
-      "/characters/usagi/image-02.jpg",
-      "/characters/usagi/image-03.jpg",
-      "/characters/usagi/image-04.jpg",
-      "/characters/usagi/image-05.jpg",
-      "/characters/usagi/image-06.jpg",
-      "/characters/usagi/image-07.jpg",
-      "/characters/usagi/image-08.jpg"
-    ],
-    "hasCopyright": true,
-    "origin": "日本漫画吉伊卡哇 (Chiikawa)角色"
-  },
-  {
-    "id": "hachiware",
-    "cardCover": "/card-covers/hachiware.png",
-    "name": "小八",
-    "type": "官方IP",
-    "source": [
-      "影视游"
-    ],
-    "contributor": "@Yi Ding",
-    "createdAt": "2026-12-11T00:10:44.384Z",
-    "cover": 0,
-    "hashtags": [
-      "#chiikawa",
-      "#吉伊卡哇",
-      "#小八"
-    ],
-    "imageNames": [
-      "小八-透明首图.png",
-      "小八头像__.__________.___2.jpg",
-      "小八头像__.__________.___3.jpg",
-      "小八头像__.__________.___4.jpg",
-      "小八头像__.__________.___5.jpg",
-      "小八头像__.__________.___6.jpg",
-      "小八头像__.__________.___7.jpg",
-      "小八宝宝_1.jpg",
-      "小八宝宝_3.jpg",
-      "小八宝宝_5.jpg",
-      "小八宝宝_6.jpg",
-      "小八宝宝_8.jpg"
-    ],
-    "images": [
-      "/characters/hachiware/cover.png",
-      "/characters/hachiware/image-02.jpg",
-      "/characters/hachiware/image-03.jpg",
-      "/characters/hachiware/image-04.jpg",
-      "/characters/hachiware/image-05.jpg",
-      "/characters/hachiware/image-06.jpg",
-      "/characters/hachiware/image-07.jpg",
-      "/characters/hachiware/image-08.jpg",
-      "/characters/hachiware/image-09.jpg",
-      "/characters/hachiware/image-10.jpg",
-      "/characters/hachiware/image-11.jpg",
-      "/characters/hachiware/image-12.jpg"
-    ],
-    "hasCopyright": true,
-    "origin": "日本漫画吉伊卡哇 (Chiikawa)角色"
-  },
-  {
-    "id": "chiikawa",
-    "cardCover": "/card-covers/chiikawa.png",
-    "name": "吉伊",
-    "type": "官方IP",
-    "source": [
-      "影视游"
-    ],
-    "contributor": "@Yi Ding",
-    "createdAt": "2026-12-11T00:08:09.940Z",
-    "cover": 0,
-    "hashtags": [
-      "#chiikawa",
-      "#吉伊卡哇",
-      "#吉伊"
-    ],
-    "imageNames": [
-      "吉伊-透明首图.png",
-      "吉伊太萌了__2.jpg",
-      "吉伊太萌了__3.jpg",
-      "吉伊太萌了__5.jpg",
-      "吉伊太萌了__6.jpg",
-      "_吉伊_话题___1.jpg",
-      "_吉伊_话题___5.jpg",
-      "_吉伊_话题___7.jpg",
-      "吉伊太萌了__7.jpg",
-      "吉伊太萌了__10.jpg",
-      "吉伊太萌了__11.jpg"
-    ],
-    "images": [
-      "/characters/chiikawa/cover.png",
-      "/characters/chiikawa/image-02.jpg",
-      "/characters/chiikawa/image-03.jpg",
-      "/characters/chiikawa/image-04.jpg",
-      "/characters/chiikawa/image-05.jpg",
-      "/characters/chiikawa/image-06.jpg",
-      "/characters/chiikawa/image-07.jpg",
-      "/characters/chiikawa/image-08.jpg",
-      "/characters/chiikawa/image-09.jpg",
-      "/characters/chiikawa/image-10.jpg",
-      "/characters/chiikawa/image-11.jpg"
-    ],
-    "hasCopyright": true,
-    "origin": "日本漫画吉伊卡哇 (Chiikawa)角色"
   },
   {
     "id": "naiwa",
