@@ -1,5 +1,88 @@
 [
   {
+    "id": "jean-phil",
+    "cardCover": "/card-covers/jean-phil.png",
+    "name": "Jean Phil",
+    "type": "真人IP",
+    "source": [
+      "TikTok",
+      "Instagram"
+    ],
+    "contributor": "@康旭婷",
+    "createdAt": "2026-12-23T00:43:40.906Z",
+    "cover": 0,
+    "hashtags": [
+      "#jeanphil",
+      "#虚拟网红"
+    ],
+    "imageNames": [
+      "Jean Phil.png",
+      "3f5e587e0ef4e0c771096fcbcae5bd0a.png",
+      "2237cdc2680a71a0d0a4b1c453bb60fc.png",
+      "68233ff0e237668d259869789e93333f.png",
+      "f7e38f2b1496b95a18a62e2524efeb8c.png"
+    ],
+    "images": [
+      "/characters/jean-phil/cover.png",
+      "/characters/jean-phil/image-02.png",
+      "/characters/jean-phil/image-03.png",
+      "/characters/jean-phil/image-04.png",
+      "/characters/jean-phil/image-05.png"
+    ],
+    "hasCopyright": true,
+    "origin": "Jean Phil 是（AI）生成的虚拟网红角色，全称为“Jean Philanthrope”。他在2026年9月左右于 TikTok 和 Instagram 等社交平台迅速走红"
+  },
+  {
+    "id": "roblox",
+    "cardCover": "/card-covers/roblox.png",
+    "name": "Roblox",
+    "type": "官方IP",
+    "source": [],
+    "contributor": "@康旭婷",
+    "createdAt": "2026-12-23T00:40:55.964Z",
+    "cover": 0,
+    "hashtags": [
+      "#roblox",
+      "#罗布乐思"
+    ],
+    "imageNames": [
+      "Roblox.png",
+      "01.png",
+      "02.png",
+      "03.png",
+      "04.png",
+      "05.png",
+      "06.png",
+      "07.png",
+      "08.png",
+      "09.png",
+      "010.png",
+      "011.png",
+      "012.png",
+      "013.png",
+      "014.png"
+    ],
+    "images": [
+      "/characters/roblox/cover.png",
+      "/characters/roblox/image-02.png",
+      "/characters/roblox/image-03.png",
+      "/characters/roblox/image-04.png",
+      "/characters/roblox/image-05.png",
+      "/characters/roblox/image-06.png",
+      "/characters/roblox/image-07.png",
+      "/characters/roblox/image-08.png",
+      "/characters/roblox/image-09.png",
+      "/characters/roblox/image-10.png",
+      "/characters/roblox/image-11.png",
+      "/characters/roblox/image-12.png",
+      "/characters/roblox/image-13.png",
+      "/characters/roblox/image-14.png",
+      "/characters/roblox/image-15.png"
+    ],
+    "hasCopyright": true,
+    "origin": "Roblox（罗布乐思）游戏平台的玩家虚拟形象系统 Roblox Avatar，由 Roblox Corporation 推出，玩家可以自由组合身体、五官、服装和配饰，创造自己的角色形象"
+  },
+  {
     "id": "uncle-jimbo",
     "cardCover": "/card-covers/uncle-jimbo.png",
     "name": "Uncle Jimbo",

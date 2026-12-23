@@ -95,7 +95,7 @@ function card(record, { preview }) {
   const container = element('article', 'card');
   const cover = element('div', 'cover');
   const coverImage = image(record.cardCover ?? record.images[record.cover], record.name + '首图');
-  if (record.id === 'glorp' || record.id === 'delta-cat') cover.classList.add('cover-extended');
+  if (['glorp', 'delta-cat', 'jean-phil'].includes(record.id)) cover.classList.add('cover-extended');
   coverImage.addEventListener('load', () => {
     if (coverImage.naturalWidth > coverImage.naturalHeight * 1.3) {
       cover.classList.add('cover-wide');
